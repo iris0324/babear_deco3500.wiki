@@ -144,7 +144,54 @@ Visitors can contribute a visual fragment and personal perspective for future vi
 
 The latest digital interface direction also includes **Live Gallery Chat**, allowing visitors inside the gallery to communicate around artworks and challenges.
 
-<!-- Add the latest combined Iteration 3 user-flow image here after uploading it to docs/Design/images/ -->
+### Latest Digital Interaction Flows
+
+The latest interface design translates the earlier conceptual interactions into a more complete mobile experience. Rather than treating the prototype as a single linear activity, the system now connects account access, gallery verification and several different levels of social participation.
+
+#### 1. Login and Gallery Access
+
+![Iteration 3 Login and Location Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/Flow_image/Page1.png)
+
+The entry flow introduces account creation, login and gallery-location verification. Location is used to distinguish between general browsing and features intended for visitors who are physically inside the gallery.
+
+Visitors who do not provide location access can continue with limited functionality, while on-site visitors can access social and collaborative features.
+
+#### 2. Borrowed Eyes
+
+![Iteration 3 Borrowed Eyes Complete Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/Flow_image/Page2.png)
+
+The updated **Borrowed Eyes** flow retains the original idea of exploring another visitor's way of seeing an artwork, but expands it into both individual and collaborative play.
+
+Visitors first browse artwork fragments and previous perspectives. They may then:
+
+- continue independently through **Play Alone**; or
+- join or create a team through **Play Together**.
+
+In team play, each visitor contributes a personal comment to unlock an individual clue. These clues are then shared with the group, encouraging members to combine different information before making a collective artwork guess.
+
+The flow develops the earlier visitor-trace concept into a more reciprocal structure:
+
+> **Encounter another perspective → contribute your own perspective → receive information → share with others → collaboratively interpret and search**
+
+#### 3. Blind Eyes
+
+![Iteration 3 Blind Eyes Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/Flow_image/Page3.png)
+
+**Blind Eyes** explores a more direct form of social interaction through information asymmetry.
+
+One visitor acts as the **Describer / Eye**, while another acts as the **Guesser / Finder**. The pair must communicate because they do not initially have access to the same information.
+
+The interaction combines:
+
+- factual questions;
+- perspective-based questions;
+- personal interpretations;
+- progressive clues;
+- repeated artwork guesses.
+
+The intention is not only to identify the artwork, but to create reasons for visitors to explain how they perceive it and respond to another person's way of seeing it.
+
+Round 3 testing showed that interpretive questions could still be used mainly as search strategies. For this reason, perspective exchange remains an ongoing design challenge rather than an assumed outcome of communication.
 
 ---
 
