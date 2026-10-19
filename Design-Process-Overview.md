@@ -1,17 +1,29 @@
 # Design Process Overview
 
-> **Working draft.** Sections marked **TBD** should be updated when the functional prototype, framework application and later evaluation are completed.
-
 ## Project Summary
 
-Our project investigates how social and contextual computing can support engagement in physical art galleries. We focus primarily on casual and less-experienced visitors who may be interested in art but feel uncertain about how to begin interpreting an unfamiliar artwork or expressing their own view.
+**Borrowed Eyes** explores how social and contextual computing can support meaningful engagement with physical artworks.
 
-Rather than using technology mainly to deliver more expert information, we explored how a lightweight interaction could help visitors form a personal interpretation, encounter another visitor's perspective and return attention to the physical artwork.
+Our project began by investigating how casual and less-experienced gallery visitors form interpretations of artworks, how other visitors' perspectives might support reflection, and how mobile technology could support this process without distracting attention from the physical gallery experience.
 
-Our current concept is **Borrowed Eyes**: a cumulative visitor-generated experience in which one visitor leaves a visual detail, clue and interpretation for a future visitor. The later visitor searches for the artwork, interprets it independently, compares perspectives, looks again and then contributes a new trace for somebody else.
+Across multiple rounds of research, prototyping and evaluation, the project evolved through three major design stages:
 
-## 1. Research and Design Opportunity
+> **Art Persona → Borrowed Eyes → Flexible Social Participation**
 
+The latest design direction supports different levels of social interaction rather than assuming that every visitor wants the same type of gallery experience.
+
+Visitors may:
+
+- explore visitor-created perspectives independently;
+- interact with another visitor through **Blind Eyes**;
+- collaborate in a small group using shared clues and discussion;
+- contribute their own perspective through **Leave Your Eyes**.
+
+The design process was driven by an iterative cycle of:
+
+> **Research → Design → Prototype → Evaluation → Refinement**
+
+Each iteration changed not only the interface, but also our understanding of what meaningful social interaction in a gallery could be.
 ### Literature and domain research
 
 Our literature review focused on three connected areas:
