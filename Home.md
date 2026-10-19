@@ -1,145 +1,48 @@
-# Academic Literature and Related Work
+# Babear — Borrowed Eyes
 
-## 1. Overview
+**DECO3500 Social & Mobile Computing · Semester 2, 2026**  
+**Team 6 — The University of Queensland**
 
-Our literature research focused on how visitors interpret and engage with artworks, how other visitors can support meaning-making, and how mobile technology can support gallery experiences without distracting from physical artworks.
+## Project Overview
 
-The research was guided by four areas:
+**Borrowed Eyes** is a social and contextual gallery experience exploring how artworks can become shared starting points for observation, interpretation and communication.
 
-- **Interpretation** — confidence in forming personal interpretations
-- **Engagement** — active and passive ways of viewing artworks
-- **Social interaction** — the role of other visitors and their perspectives
-- **Mobile and contextual computing** — supporting engagement while keeping attention on physical artworks
+Our project began by investigating how casual and less-experienced gallery visitors form interpretations of artworks and how other visitors' perspectives might support reflection without distracting attention from the physical gallery experience.
 
-Eight academic works were reviewed across these areas.
+Across multiple design iterations, the project evolved from individual interpretation prompts into a system supporting different levels of social participation.
 
----
+The current design explores:
 
-## 2. Interpretation and Engagement
+- **Borrowed Eyes** — visitors explore details and perspectives left by others, either independently or collaboratively.
+- **Blind Eyes** — two visitors exchange information and interpretations to identify an artwork.
+- **Collaborative / Face-to-Face interaction** — small groups share different clues, negotiate possibilities and make joint decisions.
+- **Leave Your Eyes** — visitors contribute a visual detail and personal perspective for future participants.
 
-### Shaer et al. (2011) — ARTeMuse
+The overall design goal is to support **perspective exchange and meaningful gallery engagement while allowing visitors to choose how socially involved they want to be**.
 
-Shaer et al. (2011) found that beginning museum visitors could feel uncomfortable forming or sharing opinions about artworks. Their ARTeMuse system used questions and activities to encourage closer observation and reflection. Participants spent more time with artworks and reported deeper analysis and opinion formation.
+## Design Evolution
 
-**What we learned:**  
-Less-experienced visitors may need an easy starting point for interpretation rather than simply more information. Prompts can help move the experience from passive viewing toward active observation and reflection.
+> **Art Persona → Borrowed Eyes → Perspective Exchange → Flexible Social Participation**
 
----
+Our design changed through literature research, gallery visitor interviews, an exploratory survey, paper prototyping and formative user testing.
 
-## 3. Visitor Perspectives and Social Meaning-Making
+## Wiki Navigation
 
-### Yi et al. (2022) — VSCI
+- [[Academic Literature and Related Work]]
+- [[Design Process Overview]]
+- [[Ethical Considerations]]
+- [[Internal Meeting Records]]
 
-Yi et al. (2022) studied Visitor-Based Social Contextual Information (VSCI), including visitors' emotions, behaviours, evaluations, and opinions. Their study found that seeing other visitors' perspectives could support comparison and expose visitors to different ways of understanding artworks.
+## Repository Documentation
 
-**What we learned:**  
-Visitor perspectives can provide an additional layer of interpretation alongside expert information.
+- [Research](https://github.com/iris0324/babear_deco3500/tree/main/docs/Research)
+- [Design](https://github.com/iris0324/babear_deco3500/tree/main/docs/Design)
+- [Evaluation](https://github.com/iris0324/babear_deco3500/tree/main/docs/Evaluation)
+- [Prototype](https://github.com/iris0324/babear_deco3500/tree/main/Prototype)
+- [Poster and Promotional Materials](https://github.com/iris0324/babear_deco3500/tree/main/docs/Poster)
 
-### Eklund (2020)
+## Current Status
 
-Eklund (2020) found that museum meaning-making can develop through shared knowledge, play, movement, and connections to familiar experiences.
+The project has completed three stages of concept development and multiple rounds of formative research and evaluation.
 
-**What we learned:**  
-Interpretation can be social. Other visitors can become a resource for meaning-making rather than simply people sharing the same physical space.
-
-### Ryding et al. (2021) — Gift / Never Let Me Go
-
-Ryding et al. (2021) explored interpersonal museum experiences where one person's choices or actions could shape another person's visit.
-
-**What we learned:**  
-Social interaction does not always need to happen through normal face-to-face conversation. One visitor can influence another visitor's experience indirectly.
-
----
-
-## 4. Mobile Technology and Physical Attention
-
-### Aoki et al. (2002) — Sotto Voce
-
-Sotto Voce allowed museum companions to share parts of their mobile audio experience, supporting awareness and conversation around museum objects.
-
-**What we learned:**  
-Mobile technology can support shared attention instead of creating completely separate individual experiences.
-
-### Sung et al. (2010)
-
-Sung et al. (2010) found that electronic guides can compete with physical exhibits for visitors' attention.
-
-**What we learned:**  
-Digital interaction should support the artwork rather than become the main focus of the gallery experience.
-
-### Stanković Elesini et al. (2022)
-
-Stanković Elesini et al. (2022) discussed risks including head-down behaviour, isolation, and reduced conversation. However, mobile activities connected to the physical museum environment could support engagement and reduce noticeable head-down behaviour.
-
-**What we learned:**  
-The important question is not only whether visitors use a phone, but what the technology encourages them to do. It should guide attention back to the physical environment.
-
----
-
-## 5. Related Work on Social Interpretation
-
-### Winter (2019) — In-Gallery Social Interpretation Platform
-
-Winter (2019) presented a proposed system and requirements study for supporting visitor-generated social interpretation in galleries. It was not a deployed and evaluated system.
-
-The work considered how visitors could contribute and respond to interpretations, while also raising issues around participation and visitor-generated content.
-
-**What we learned:**  
-Visitor-generated interpretation is worth exploring, but participation needs to remain simple and connected to the physical gallery experience.
-
----
-
-## 6. Literature Summary
-
-| Literature | Main Contribution | Relevance to Our Project |
-|---|---|---|
-| **Shaer et al. (2011)** | Beginning visitors and active reflection | Support confidence and active interpretation |
-| **Yi et al. (2022)** | Visitor-generated perspectives | Support comparison between interpretations |
-| **Eklund (2020)** | Social meaning-making | Other visitors can support interpretation |
-| **Ryding et al. (2021)** | Interpersonal museum experiences | Social connection can be indirect |
-| **Aoki et al. (2002)** | Shared mobile audio | Technology can support shared attention |
-| **Sung et al. (2010)** | Digital and physical attention | Avoid making the screen the main focus |
-| **Stanković Elesini et al. (2022)** | Mobile museum engagement | Connect mobile activities to physical space |
-| **Winter (2019)** | Social interpretation requirements | Consider lightweight visitor participation |
-
----
-
-## 7. Research Synthesis
-
-Together, the literature suggests three main directions for our project:
-
-### Personal Interpretation
-Less-experienced visitors may benefit from simple support that helps them observe artworks and form their own responses.
-
-### Social Perspectives
-Other visitors' interpretations can provide different ways of seeing an artwork. Social interaction may also happen indirectly rather than only through direct conversation.
-
-### Physical Artwork Attention
-Mobile technology can support social and interpretive activities, but the physical artwork should remain the centre of the experience.
-
-From these findings, we identified a design space around:
-
-> **Personal interpretation + Other visitors' perspectives + Physical artwork attention**
-
-This literature provides the academic basis for our user research and later design exploration.
-
----
-
-## References
-
-Aoki, P. M., Grinter, R. E., Hurst, A., Szymanski, M. H., Thornton, J. D., & Woodruff, A. (2002). *Sotto Voce: Exploring the interplay of conversation and mobile audio spaces.*
-
-Eklund, L. (2020). A shoe is a shoe is a shoe: Interpersonalization and meaning-making in museums – Research findings and design implications. *International Journal of Human–Computer Interaction, 36*(16), 1503–1513.
-
-Shaer, O., Olson, J., Edwards, M., & Valdes, C. (2011). *Art App-reciation: Fostering engagement and reflection in museums through a social-mobile application.* Museums and the Web.
-
-Ryding, K., Spence, J., Løvlie, A. S., & Benford, S. (2021). Interpersonalizing intimate museum experiences. *International Journal of Human–Computer Interaction, 37*(12), 1151–1172.
-
-Stanković Elesini, U., et al. (2022). Mobile serious game for enhancing user experience in museum. *Journal on Computing and Cultural Heritage, 16*(1), 1–26.
-
-Sung, Y.-T., Chang, K.-E., Hou, H.-T., & Chen, P.-F. (2010). Designing an electronic guidebook for learning engagement in a museum of history. *Computers in Human Behavior, 26*(1), 74–83.
-
-Winter, M. (2019). Requirements for an in-gallery social interpretation platform: A museum perspective. *Proceedings of the 3rd International Conference on Computer-Human Interaction Research and Applications*, 66–77.
-
-Yi, T., Lee, H., Yum, J., & Lee, J.-H. (2022). The influence of visitor-based social contextual information on visitors' museum experience. *PLOS ONE, 17*(5), e0266856.
-
+Current work focuses on refining the latest digital interaction design, documenting the final design process, addressing ethical considerations, and preparing the prototype and exhibition materials.
