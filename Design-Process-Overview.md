@@ -150,7 +150,7 @@ The latest interface design translates the earlier conceptual interactions into 
 
 #### 1. Login and Gallery Access
 
-![Iteration 3 Login and Location Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/Flow_image/Page1.png)
+![Iteration 3 Login and Location Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/FLow_image/Page1.png)
 
 The entry flow introduces account creation, login and gallery-location verification. Location is used to distinguish between general browsing and features intended for visitors who are physically inside the gallery.
 
@@ -158,7 +158,7 @@ Visitors who do not provide location access can continue with limited functional
 
 #### 2. Borrowed Eyes
 
-![Iteration 3 Borrowed Eyes Complete Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/Flow_image/Page2.png)
+![Iteration 3 Borrowed Eyes Complete Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/FLow_image/Page2.png)
 
 The updated **Borrowed Eyes** flow retains the original idea of exploring another visitor's way of seeing an artwork, but expands it into both individual and collaborative play.
 
@@ -175,7 +175,7 @@ The flow develops the earlier visitor-trace concept into a more reciprocal struc
 
 #### 3. Blind Eyes
 
-![Iteration 3 Blind Eyes Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/Flow_image/Page3.png)
+![Iteration 3 Blind Eyes Flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/FLow_image/Page3.png)
 
 **Blind Eyes** explores a more direct form of social interaction through information asymmetry.
 
