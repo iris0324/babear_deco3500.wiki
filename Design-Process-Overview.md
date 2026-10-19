@@ -214,19 +214,42 @@ Key limitations include:
 These limitations identify questions for refinement rather than invalidating the design direction.
 
 ---
-
 ## 10. Team Contributions
 
-| Team member | Main contribution area |
+The project was developed collaboratively by all five team members. While each member took primary responsibility for particular areas, many activities — including research synthesis, concept development, testing, documentation and design refinement — were completed through shared discussion and iterative team work.
+
+The table below summarises each member's **primary contribution areas**, rather than implying strict or exclusive task ownership.
+
+| Team member | Primary contributions |
 |---|---|
-| **Yunlin Wang (Iris)** | Team documentation, GitHub organisation, research support and shared project coordination |
-| **Yining Zhu (Ning)** | Domain research, literature review and research synthesis |
-| **Binyan Zhang (Zoe)** | User research, interviews, observations and research analysis |
-| **Muchu Wang (Muchu)** | Interaction and UX design, user flows, interface design, concept development, prototyping/testing support and Wiki documentation |
-| **Xinyue Chang (Ivy)** | Team coordination, technical prototyping and prototype testing |
+| **Yunlin Wang (Iris)** | Contributed to the early development and implementation of the web prototype, including initial page construction and front-end setup. Maintained and updated GitHub throughout the project, supported repository organisation and documentation, and helped keep project materials accessible and traceable. Also contributed to shared design discussions, project coordination, prototype refinement and the integration of team outputs into the repository. |
+| **Yining Zhu (Ning)** | Took a major role in organising, consolidating and archiving project files within GitHub. Contributed to the design of the exploratory survey, including question development and the structuring of research topics around participation, communication and gallery experience. Participated in interview analysis and research synthesis, helping translate qualitative findings into clearer design implications. Also contributed to team documentation, concept discussion and the preparation of research evidence for later design iterations. |
+| **Binyan Zhang (Zoe)** | Contributed extensively to user research, including participant-facing research activities, interviews and the collection of qualitative evidence about visitor behaviour, interpretation and social comfort. Supported the analysis of user feedback and helped identify recurring themes that informed design decisions. Also contributed to website optimisation and maintenance during later development, helping refine the usability and presentation of the digital prototype. Participated in shared testing, evaluation and iterative design discussions. |
+| **Muchu Wang (Muchu)** | Contributed to interview analysis and user-experience interpretation, with a particular focus on translating research findings into interaction requirements and design decisions. Led substantial work on interaction-flow development, user journeys and the structure of key social interactions across Art Persona, Borrowed Eyes, Blind Eyes and later collaborative modes. Contributed to webpage UI/UX design, interface structure, visual interaction logic and prototype refinement. Also supported user testing, evaluation synthesis, Wiki documentation and the communication of the design process across iterations. |
+| **Xinyue Chang (Ivy)** | Took a major coordination role in organising team responsibilities, maintaining progress across parallel tasks and helping align research, design and technical work. Contributed substantially to prototype development and implementation, including the transition from conceptual and paper prototypes toward the integrated digital proof of concept. Led or supported final visual refinement of the prototype and overall presentation quality. Also contributed to testing, technical decision-making, feasibility discussions and the integration of design feedback into the final prototype direction. |
 
-Specific work and decisions are also documented through the repository, evaluation files and team records.
+### Collaborative Work
 
+Although the table identifies primary contribution areas, the project involved substantial overlap between roles. All team members contributed to multiple stages of the process, including:
+
+- research and literature discussion;
+- interpretation of user research findings;
+- design ideation and concept critique;
+- development and refinement of interaction concepts;
+- prototype review and testing;
+- discussion of tutor feedback;
+- iterative decision-making between design rounds;
+- shared documentation and preparation for assessment deliverables.
+
+For this reason, the contribution summary should be read as an overview of each member's main areas of responsibility, rather than a complete record of every individual action.
+
+More detailed evidence of project activity can be traced through:
+
+- GitHub commits and file history;
+- repository documentation;
+- evaluation records;
+- shared design artefacts;
+- Internal Meeting Records.
 ---
 
 ## Key Project Links
