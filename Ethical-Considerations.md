@@ -1,200 +1,400 @@
 # Ethical Considerations
 
-> **Working draft.** The issues below are grounded in the project's current research, design and evaluation records. The assessment brief also requires the team to use an ethics framework. The repository does not yet document which framework has been selected, so the final version must explicitly map these issues to the chosen framework rather than presenting this page as a completed framework analysis.
+## Ethics Framework
 
-## Ethics Framework Status
+We used the **Ethical Disclaimer** from the *Ethics for Designers* toolkit to structure our ethical reflection.
 
-**TBD:** Select and apply the team's chosen ethics framework (for example, the framework specified/approved in the course materials). Record:
+The framework asks designers to consider:
 
-- the framework name and citation;
-- the relevant dimensions/questions;
-- how each dimension changed or challenged the design;
-- unresolved risks.
+1. the current design context;
+2. relevant stakeholders;
+3. design intentions;
+4. potentially unethical situations created by the design;
+5. which consequences and risks the design team should take responsibility for.
 
-## 1. Privacy, Anonymity and Personal Data
+Rather than treating ethics as a final checklist, we used these questions to identify risks that became more visible as Borrowed Eyes evolved from anonymous visitor traces into paired, group and live social interaction.
 
-### Risk
+Reference:  
+[Ethics for Designers — Ethical Disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer)
 
-Borrowed Eyes depends on visitor-generated interpretations. Public contribution can create privacy concerns if names, profiles, photographs or other identifying information are attached unnecessarily.
+---
 
-User research already suggests that some visitors prefer anonymous participation and may be discouraged by account creation, personal-data entry or direct connection with strangers. A parent participant also raised concerns about displaying a child's name, image or personal information.
+## 1. Current Design Context
 
-### Current design response
+Borrowed Eyes is designed for use in a physical art gallery.
 
-- contributions are intended to be anonymous;
-- the paper prototype does not require an account or public profile;
-- the experience focuses on the artwork/detail and interpretation rather than the identity of the contributor;
-- the contribution sheet includes permission for the anonymous card/comment to be shown in a later testing round.
+The current design includes different levels of social participation:
 
-### Remaining questions
+- independent exploration of visitor-created perspectives;
+- **Blind Eyes**, where two visitors exchange information and interpretations;
+- small-group collaborative artwork finding;
+- **Live Gallery Chat**;
+- **Leave Your Eyes**, where visitors create content for future participants.
 
-- What data will the digital prototype actually store?
-- How long will contributions be retained?
-- Can a participant withdraw/delete a contribution?
-- Will any device, account, location or analytics data make an "anonymous" contribution re-identifiable?
+The system therefore involves not only interaction with artworks, but also communication between visitors, visitor-generated content, possible account/profile data, and participation in a shared public environment.
 
-## 2. Consent to Share Visitor Contributions
+---
 
-### Risk
+## 2. Stakeholders
 
-Writing an interpretation for a prototype does not automatically mean a participant expects it to be shown publicly or reused indefinitely.
+Relevant stakeholders include:
 
-### Current design response
+- participating gallery visitors;
+- visitors who prefer not to participate;
+- quieter or socially anxious visitors;
+- children and families;
+- visitors with mobility, sensory or cognitive accessibility needs;
+- gallery staff and facilitators;
+- artists and artwork rights holders;
+- the project/design team;
+- future visitors who may encounter previously created content.
 
-The paper-prototype contribution sheet explicitly asks for permission before an anonymous card/comment is shown to a later testing round.
+Ethical decisions therefore need to consider people beyond the immediate user completing the activity.
 
-### Remaining questions
+---
 
-- How will consent work in the final interface?
-- Is sharing opt-in by default?
-- Can visitors contribute privately without publishing?
-- How will consent be explained without creating excessive friction?
+## 3. Design Intentions
 
-## 3. Interpretive Influence and Anchoring
+Our design intentions are to:
 
-### Risk
+- support personal interpretation without implying that there is one correct meaning;
+- help visitors encounter different perspectives;
+- encourage closer observation of physical artworks;
+- offer different levels of social participation;
+- avoid forcing direct interaction with strangers;
+- keep digital interaction secondary to the physical gallery experience;
+- allow visitors to contribute perspectives for future participants.
 
-Showing another visitor's interpretation too early may anchor the current visitor's response, reduce independent meaning-making or create the impression that one interpretation is more legitimate.
+These intentions are positive, but they do not guarantee positive outcomes. The following sections identify situations in which the design could create harm, pressure or exclusion.
 
-### Current design response
+---
 
-Borrowed Eyes deliberately requires the current visitor to **respond independently before** the previous visitor's interpretation is revealed. This supports interpretive agency and makes disagreement acceptable.
-
-Round 2 also suggested that the design should aim for **perspective expansion**, not consensus.
-
-### Remaining questions
-
-- Does the digital interface visually privilege earlier comments?
-- Could popularity metrics create a "majority interpretation" effect?
-- Should comments be random, contrasting, similar or curator-selected?
-
-## 4. Moderation, Harmful Content and Trust
-
-### Risk
-
-A visitor-generated system can contain irrelevant, offensive, misleading or personally identifying content. Anonymous contribution reduces social pressure but can also reduce accountability.
-
-User research explicitly raised the need for moderation.
-
-### Current design response
-
-The prototype keeps contributions short and artwork-specific, reducing the scope for unrelated content.
-
-### Remaining questions
-
-- Who moderates contributions: gallery staff, automated filtering, users, or a combination?
-- What can visitors report?
-- How quickly should harmful content be removed?
-- How should moderation avoid erasing legitimate disagreement or unusual interpretations?
-
-## 5. Children and Family Contexts
+## 4. Social Pressure and Participation
 
 ### Risk
 
-The system may be encountered by families, including children. A parent participant raised privacy concerns around children's names, images and personal information.
+The newer design introduces direct interaction through Blind Eyes, team activities and Live Gallery Chat.
 
-### Current design response
+Visitors may feel pressure to reply, continue a conversation, meet another participant, or express an interpretation when they would prefer not to.
 
-The concept does not require a public identity or personal profile.
+Our survey reinforces this concern: only a minority of respondents reported feeling confident sharing interpretations with other visitors, and some participants were concerned about communication difficulty or social pressure.
 
-### Remaining questions
+### Design response
 
-- If future research directly recruits minors, what consent/assent process is required?
-- Should child-created contributions be treated differently?
-- How should content visibility/moderation work for family audiences?
+- participation should remain optional;
+- visitors should be able to choose different levels of social interaction;
+- a Solo / independent pathway should remain available;
+- activities should clearly communicate duration and expectations;
+- users should be able to leave an interaction without penalty.
 
-## 6. Physical Accessibility and Non-Participating Visitors
+### Remaining concern
 
-### Risk
+A technically optional activity may still feel socially compulsory if the interface strongly rewards group participation or makes solo participation appear secondary.
 
-Borrowed Eyes asks participants to move through a shared gallery, search for details and potentially spend longer around selected artworks. This could affect circulation, crowding or access for people who are not participating. The search mechanic may also disadvantage visitors with mobility, vision, cognitive or sensory access needs.
+---
 
-The stakeholder analysis already identifies non-participating visitors and accessibility/movement as design considerations rather than confirmed problems.
-
-### Current design response
-
-The paper prototype has so far been used as a small-scale formative activity rather than a full public deployment.
-
-### Remaining questions
-
-- Can the experience be completed without rushing or blocking viewing space?
-- Are clues available in accessible formats?
-- Can visitors choose alternative interaction modes?
-- Does the route assume physical abilities that not all visitors have?
-
-## 7. Mobile Attention and Cognitive Load
+## 5. Unequal Participation and Dominant Voices
 
 ### Risk
 
-The project is specifically trying to avoid turning a gallery visit into a screen-centred experience. A digital version could undermine the design opportunity if visitors spend more time reading, typing or navigating the interface than observing artworks.
+Group interaction does not automatically create equal participation.
 
-### Current design response
+Round 3 Face-to-Face testing showed that a quieter participant found it harder to speak up, even though they still contributed to the task.
 
-- research requirements specify brief interaction;
-- the paper prototype uses searching and re-observation as physical tasks;
-- Round 2 strengthened the explicit **look again** step.
+Dominant participants may shape group decisions, interrupt others, or cause less confident visitors to withdraw.
 
-### Remaining questions
+### Design response
 
-- How much screen time does the digital prototype introduce?
-- Can clues and social content be glanceable?
-- What is the minimum amount of typing needed to contribute meaningfully?
+- provide complementary clues so different members have useful information;
+- design prompts that create opportunities for multiple perspectives;
+- avoid assuming that equal speaking time is necessary for meaningful contribution;
+- allow low-verbal or text-based contribution where possible.
 
-## 8. Location and Context Data
+### Remaining concern
 
-### Risk
+Structured participation can help, but excessive turn-taking rules may make the experience artificial or uncomfortable.
 
-A later context-aware version may use the visitor's gallery location or area to deliver relevant clues. Fine-grained location tracking can create privacy and surveillance concerns if it is unnecessary or retained.
+---
 
-### Current design response
-
-No location-aware digital implementation is currently documented; therefore this risk has not yet been technically tested.
-
-### Remaining questions
-
-- Is exact tracking necessary, or is a manually selected gallery/room enough?
-- Can location processing happen locally without storing movement histories?
-- What location data, if any, is retained?
-
-## 9. Artwork Photography and Gallery Policy
+## 6. Partner Dependency and Non-Response
 
 ### Risk
 
-The prototype uses cropped visual details and asks contributors to photograph or identify a detail. Photography rules, artwork copyright, artist rights and gallery policy may differ between exhibitions.
+Blind Eyes depends on another participant responding.
 
-### Current design response
+Survey respondents identified an unresponsive partner as a concern. If one person stops responding, the other visitor may be unable to continue the activity.
 
-The paper prototype uses selected artwork details for formative testing.
+This creates a dependency that does not exist in a purely individual gallery experience.
 
-### Remaining questions
+### Design response
 
-- Does the host gallery permit photography for the selected works?
-- Can the system use gallery-provided images instead of user photographs?
-- What attribution/licensing is required for public deployment or tradeshow documentation?
+Possible safeguards include:
 
-## 10. Ethical Design Decisions to Preserve
+- clear response expectations;
+- the ability to leave or rematch;
+- fallback clues if communication stops;
+- an independent route to continue the activity.
 
-Based on the current project evidence, the following principles should remain visible in later iterations:
+### Remaining concern
 
-1. **Independent interpretation first** — do not expose social influence before the visitor has space to form a response.
-2. **Sharing is voluntary** — contribution should not automatically equal publication.
-3. **Anonymous by default where possible** — collect only information needed for the experience.
-4. **Disagreement is valid** — do not rank interpretations as correct/incorrect or force consensus.
-5. **Artwork-centred interaction** — technology should return attention to the physical artwork.
-6. **Moderation without over-control** — protect participants from harmful content while preserving plural interpretations.
-7. **Accessible participation** — do not assume one route, device ability or mode of interaction suits every visitor.
+The system should not punish or blame a participant who stops responding, since they may have legitimate reasons for leaving.
 
-## Open Ethics Actions
+---
 
-- [ ] Select and cite the required ethics framework.
-- [ ] Map each risk above to the framework.
-- [ ] Confirm data collected/stored by the digital prototype.
-- [ ] Define consent and deletion/withdrawal behaviour.
-- [ ] Define moderation/reporting behaviour.
-- [ ] Check gallery photography/image-use rules.
-- [ ] Evaluate accessibility and shared-space effects in later testing.
-- [ ] Add ethics changes made after the next prototype evaluation.
+## 7. Privacy, Accounts and Personal Data
+
+### Risk
+
+The latest digital flow includes account/login and profile features.
+
+Persistent accounts may create unnecessary collection of personal information, activity histories, or identifiable contribution records.
+
+This creates greater privacy risk than the earlier anonymous paper prototype.
+
+### Design response
+
+The final prototype should minimise data collection and clearly distinguish between information needed for the experience and information that is optional.
+
+Where possible:
+
+- allow guest participation;
+- avoid displaying unnecessary personal information;
+- keep contributions anonymous or pseudonymous;
+- provide clear control over what is shared publicly.
+
+### Remaining concern
+
+Even anonymous contributions may become identifiable when combined with profile, location or activity history.
+
+---
+
+## 8. Live Gallery Chat and Unwanted Contact
+
+### Risk
+
+Live Gallery Chat creates additional risks that were not present in the original asynchronous concept.
+
+Possible issues include:
+
+- unwanted messages;
+- harassment;
+- inappropriate content;
+- repeated contact;
+- disclosure of personal information;
+- pressure to meet strangers in person.
+
+### Design response
+
+A deployed system would require:
+
+- reporting and blocking functions;
+- moderation rules;
+- clear community expectations;
+- controls over who can contact whom;
+- minimal exposure of personal information.
+
+### Remaining concern
+
+Moderation itself introduces questions about who decides what is inappropriate and how legitimate disagreement is distinguished from harmful behaviour.
+
+---
+
+## 9. Visitor-Generated Content and Moderation
+
+### Risk
+
+Leave Your Eyes allows visitors to create clues, visual fragments and interpretations for others.
+
+Content may be:
+
+- offensive;
+- irrelevant;
+- misleading;
+- personally identifying;
+- intentionally disruptive.
+
+Anonymous participation may reduce social pressure but can also reduce accountability.
+
+### Design response
+
+- keep contributions artwork-specific;
+- provide reporting mechanisms;
+- apply clear content guidelines;
+- allow inappropriate content to be removed;
+- avoid ranking interpretations as objectively correct or incorrect.
+
+### Remaining concern
+
+Over-moderation could remove unusual or minority interpretations simply because they differ from dominant viewpoints.
+
+---
+
+## 10. Interpretive Influence and Anchoring
+
+### Risk
+
+Showing another visitor's interpretation too early may influence the current visitor before they have formed their own response.
+
+It may also create the impression that an earlier or popular interpretation is more authoritative.
+
+### Design response
+
+A principle retained from earlier iterations is:
+
+> **Independent interpretation first.**
+
+Where relevant, visitors should have space to form their own response before seeing another person's interpretation.
+
+The design should also avoid presenting agreement as the goal.
+
+### Remaining concern
+
+Popularity metrics, ratings or highly visible comments could still create a majority effect even if interpretations are shown later.
+
+---
+
+## 11. Accessibility and Physical Gallery Space
+
+### Risk
+
+The interaction asks visitors to move through the gallery, inspect artworks, communicate with others and sometimes use a mobile device.
+
+This may disadvantage people with:
+
+- mobility limitations;
+- visual impairments;
+- hearing impairments;
+- cognitive or sensory access needs;
+- limited confidence using mobile technology.
+
+Group activity could also contribute to crowding or obstruct non-participating visitors.
+
+### Design response
+
+The experience should:
+
+- avoid requiring one fixed physical route;
+- support alternative clue formats;
+- allow sufficient time;
+- avoid requiring rapid movement;
+- consider screen, text and interaction accessibility;
+- respect shared gallery space.
+
+### Remaining concern
+
+The current formative testing has not included a sufficiently diverse accessibility sample, so accessibility cannot yet be claimed as validated.
+
+---
+
+## 12. Mobile Attention and Physical Artwork
+
+### Risk
+
+A central project goal is to support engagement with physical artworks.
+
+However, features such as chat, profiles, clues and team interaction could increase screen time and shift attention away from the gallery.
+
+### Design response
+
+Digital interactions should remain brief and should repeatedly return attention to the artwork through:
+
+- searching;
+- observation;
+- comparison;
+- re-observation;
+- physical movement.
+
+### Remaining concern
+
+The latest digital interface has not yet been fully evaluated for actual screen time or attention competition.
+
+---
+
+## 13. Location and Gallery Safety
+
+### Risk
+
+Live and collaborative activities may depend on knowing whether a visitor is physically inside the gallery.
+
+Fine-grained location tracking could introduce unnecessary surveillance or movement-history collection.
+
+### Design response
+
+The design should use the minimum location information required.
+
+Where possible, gallery presence or room selection should be confirmed without storing continuous movement histories.
+
+### Remaining concern
+
+The final technical implementation will determine whether location data is actually collected and how sensitive that data becomes.
+
+---
+
+## 14. Artwork Photography and Rights
+
+### Risk
+
+Borrowed Eyes uses visual fragments of artworks.
+
+Photography and image use may be restricted by gallery rules, copyright conditions or artist rights.
+
+### Design response
+
+A public implementation should:
+
+- follow gallery photography policies;
+- use authorised images where necessary;
+- provide attribution where required;
+- avoid assuming that every artwork can legally be photographed or redistributed.
+
+---
+
+## 15. Responsibilities We Accept as Designers
+
+Using the Ethical Disclaimer framework, we consider the following to fall within our design responsibility:
+
+- avoiding unnecessary collection of personal data;
+- keeping participation voluntary;
+- providing alternatives when social interaction fails or becomes uncomfortable;
+- reducing opportunities for harassment and harmful content;
+- supporting quieter participants;
+- avoiding interface choices that imply one interpretation is correct;
+- keeping attention on the physical artwork;
+- considering accessibility and non-participating gallery visitors;
+- clearly communicating activity expectations;
+- documenting known limitations rather than overstating what testing demonstrates.
+
+Some risks, such as institutional gallery policy and final production-level data security, would require collaboration with gallery staff and technical stakeholders. However, identifying these dependencies remains part of our responsibility as designers.
+
+---
+
+## 16. Ethical Principles to Preserve
+
+The following principles should remain visible in future iterations:
+
+1. **Participation is optional.**
+2. **Different levels of social engagement should remain available.**
+3. **Independent interpretation should be protected where appropriate.**
+4. **Disagreement is valid and should not be treated as failure.**
+5. **Visitors should control what they share.**
+6. **Personal data collection should be minimised.**
+7. **Visitor-generated content requires moderation and reporting mechanisms.**
+8. **Quieter participants should have meaningful opportunities to contribute.**
+9. **Technology should redirect attention to the artwork rather than dominate it.**
+10. **Accessibility and the experience of non-participants must be considered.**
+
+---
+
+## Limitations and Ongoing Ethical Review
+
+This ethics analysis reflects the current design and formative evaluation.
+
+Several ethical questions remain unresolved because the system has not been deployed publicly at scale. These include long-term moderation, real account data, location handling, accessibility across diverse visitor groups and actual behaviour in a busy gallery environment.
+
+The Ethical Disclaimer is therefore treated as a **living document** that should be revisited as the prototype and deployment context change.
+
+---
 
 ## AI Use
 
-> **TBD — adapt to the required UQ/course referencing format:** This ethics page draft was organised and edited with generative AI assistance using the team's existing research, stakeholder analysis, experience requirements and prototype documentation. The final team should review each risk, apply the selected course ethics framework and take responsibility for the final assessment.
+Generative AI was used to assist with organising documentation and language editing. Final ethical interpretations and design decisions were reviewed by the team.
