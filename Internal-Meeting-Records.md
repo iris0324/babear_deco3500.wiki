@@ -9,7 +9,7 @@ Not all project coordination occurred in formal meetings. Some decisions were ma
 ## 20 August 2026 — Problem Space and Design Opportunity
 
 ### Participants
-Team 6 members participating in the group discussion.
+Team Babear members participating in the group discussion.
 
 ### Current Progress
 The team was refining the project problem space and research direction for the art-gallery domain.
