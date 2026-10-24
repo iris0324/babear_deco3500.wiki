@@ -92,12 +92,12 @@ Small samples, self-reported survey preferences, missing observations and no con
 
 ## 8. Team contributions
 
-This summary follows the current repository contribution record. Responsibilities overlapped; all members participated in testing and design discussions.
+This summary records the team’s contributions, with backend ownership clarified by the team. Responsibilities overlapped; all members participated in testing and design discussions.
 
 | Member | Main contributions |
 |---|---|
-| Yunlin Wang (Iris) | Initial website architecture, frontend and UI/UX foundation; code integration and repository organisation. |
-| Yining Zhu (Ning) | Research documentation, survey design, interview synthesis and evidence organisation; prototype refinement and backend development. |
+| Yunlin Wang (Iris) | Initial website architecture, frontend and UI/UX foundation; completed and refined the full backend used in the final prototype; code integration and repository organisation. |
+| Yining Zhu (Ning) | Research documentation, survey design, interview synthesis and evidence organisation; prototype refinement. |
 | Binyan Zhang (Zoe) | Interviews, testing and analysis; user flows for both rounds; later website and final prototype refinement. |
 | Muchu Wang (Muchu) | Wiki and process documentation; interviews, testing, evaluation synthesis and collaborative concept development. |
 | Xinyue Chang (Ivy) | Team coordination, concept and interaction design, prototype development and visual refinement; poster design. |
