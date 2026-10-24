@@ -2,7 +2,7 @@
 
 ## Project access
 
-- [Poster and promotional materials](https://github.com/iris0324/babear_deco3500/tree/main/docs/Poster) (the folder currently contains a description; the final poster still needs uploading).
+- [Tradeshow poster](https://github.com/iris0324/babear_deco3500/blob/main/docs/Poster/poster.png) · [Poster and promotional materials](https://github.com/iris0324/babear_deco3500/tree/main/docs/Poster)
 - [Prototype source and local setup](https://github.com/iris0324/babear_deco3500/tree/main/Prototype/functional-prototype): serve this folder locally, open `index.html`, and use the Guest entry. See [Blind Eyes online setup](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md) for multiplayer requirements. Final deployment and device testing remain to be confirmed.
 - [Ethical Considerations](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations) · [Internal Meeting Records](https://github.com/iris0324/babear_deco3500/wiki/Internal-Meeting-Records)
 
