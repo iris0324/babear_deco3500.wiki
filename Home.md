@@ -3,6 +3,12 @@
 **DECO3500 Social & Mobile Computing · Semester 2, 2026**  
 **Team 6 — The University of Queensland**
 
+## Open the project
+
+- [Online prototype](https://iris0324.github.io/babear_deco3500/)
+- [Tradeshow poster](https://github.com/iris0324/babear_deco3500/blob/main/docs/Poster/poster.png)
+- [Two-phone usage instructions](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/README.md)
+
 ## Project Overview
 
 **Borrowed Eyes** is a social and contextual gallery experience exploring how artworks can become shared starting points for observation, interpretation and communication.
@@ -45,4 +51,4 @@ Our design changed through literature research, gallery visitor interviews, an e
 
 The project has completed three stages of concept development and multiple rounds of formative research and evaluation.
 
-Current work focuses on refining the latest digital interaction design, documenting the final design process, addressing ethical considerations, and preparing the prototype and exhibition materials.
+The final backend was completed and refined by Yunlin Wang (Iris). The team confirmed on-site online testing with two phones, including QR-code access, matching and partner visibility. The tradeshow and pitch were completed. The current documentation distinguishes real online Blind Eyes from local team/gallery demonstrations and records ethical limitations.
