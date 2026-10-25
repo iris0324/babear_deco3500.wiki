@@ -23,7 +23,7 @@ Reference:
 
 Borrowed Eyes is designed for use in a physical art gallery.
 
-The current design includes different levels of social participation:
+The design explores different levels of social participation:
 
 - independent exploration of visitor-created perspectives;
 - **Blind Eyes**, where two visitors exchange information and interpretations;
@@ -31,7 +31,7 @@ The current design includes different levels of social participation:
 - **Live Gallery Chat**;
 - **Leave Your Eyes**, where visitors create content for future participants.
 
-The system therefore involves not only interaction with artworks, but also communication between visitors, visitor-generated content, possible account/profile data, and participation in a shared public environment.
+The final prototype combines real online Blind Eyes matching and chat with local demonstrations of Borrowed Eyes teams, wider gallery chat and creator publication. These differences matter when assessing which safeguards actually operate. The analysis below separates current measures, their limits and proposed improvements.
 
 ---
 
@@ -71,185 +71,73 @@ These intentions are positive, but they do not guarantee positive outcomes. The 
 
 ## 4. Social Pressure and Participation
 
-### Risk
+**Risk.** Visitors may feel obliged to share personal experiences, reply to a stranger or continue an uncomfortable activity. Our survey identified low sharing confidence and concerns about communication pressure.
 
-The newer design introduces direct interaction through Blind Eyes, team activities and Live Gallery Chat.
+**Current response.** Borrowed Eyes offers Play Alone and Play Together. In Blind Eyes, visitors choose a topic, receive a match, then use Accept Match and Start Chat. Leave Conversation and Leave Game provide an exit. Kindness reminders encourage respectful disagreement. Matching creates an opportunity for contact, not consent to meet physically or disclose personal information.
 
-Visitors may feel pressure to reply, continue a conversation, meet another participant, or express an interpretation when they would prefer not to.
-
-Our survey reinforces this concern: only a minority of respondents reported feeling confident sharing interpretations with other visitors, and some participants were concerned about communication difficulty or social pressure.
-
-### Design response
-
-- participation should remain optional;
-- visitors should be able to choose different levels of social interaction;
-- a Solo / independent pathway should remain available;
-- activities should clearly communicate duration and expectations;
-- users should be able to leave an interaction without penalty.
-
-### Remaining concern
-
-A technically optional activity may still feel socially compulsory if the interface strongly rewards group participation or makes solo participation appear secondary.
+**Trade-off and further action.** Solo is an alternative to direct conversation, but it also requires a comment to unlock a clue. Team play requires each member's comment before a formal answer. Thus mode choice does not make all contribution optional. Prompts allow a small observation rather than intimate disclosure; we should test a private or skip alternative and explain contribution requirements before starting. Leaving a local team round currently ends it without a reward, so the earlier aspiration of leaving without penalty is not fully achieved. No visitor should be pressured to remain for a game reward.
 
 ---
 
 ## 5. Unequal Participation and Dominant Voices
 
-### Risk
+**Risk.** A quieter participant in Round 3 Face-to-Face testing reported difficulty speaking up. A dominant member may control decisions even when everybody contributes.
 
-Group interaction does not automatically create equal participation.
+**Current response.** In team-based Borrowed Eyes, each member writes a personal interpretation to unlock one private clue, then chooses to share it with the team. Formal answers require all members' comments and an agreement checkbox. Text-based comments offer a route besides speaking aloud. These mechanisms structure contributions in the local team prototype; they do not prove equal influence or verify every person's consent.
 
-Round 3 Face-to-Face testing showed that a quieter participant found it harder to speak up, even though they still contributed to the task.
-
-Dominant participants may shape group decisions, interrupt others, or cause less confident visitors to withdraw.
-
-### Design response
-
-- provide complementary clues so different members have useful information;
-- design prompts that create opportunities for multiple perspectives;
-- avoid assuming that equal speaking time is necessary for meaningful contribution;
-- allow low-verbal or text-based contribution where possible.
-
-### Remaining concern
-
-Structured participation can help, but excessive turn-taking rules may make the experience artificial or uncomfortable.
+**Remaining concern.** Mandatory comments can create pressure, and the person submitting the answer can tick agreement without genuinely consulting others. We should observe whose clues affect decisions, invite quieter members without requiring equal speaking time, and test accessible alternatives. Host removal from team chat is a local demonstration and could itself exclude minority voices; removal should address harmful behaviour, not interpretive disagreement.
 
 ---
 
-## 6. Partner Dependency and Non-Response
+## 6. Matching, Partner Dependency and Non-Response
 
-### Risk
+**Risk.** Blind Eyes depends on a partner. Non-response, connection loss or an unwanted match can interrupt the gallery visit and create pressure to wait.
 
-Blind Eyes depends on another participant responding.
+**Current response.** The online backend matches two visitors selecting the same topic and assigns complementary Describer/Guesser roles. The interface displays Anonymous Partner and asks the visitor to accept the match before entering chat. Visitors can leave the conversation; after a round, Find a New Partner returns them to topic selection. Backend heartbeat expiry also handles inactive sessions. The team confirmed on-site testing with two phones: QR-code access, successful matching and visibility of the matched partner.
 
-Survey respondents identified an unresponsive partner as a concern. If one person stops responding, the other visitor may be unable to continue the activity.
-
-This creates a dependency that does not exist in a purely individual gallery experience.
-
-### Design response
-
-Possible safeguards include:
-
-- clear response expectations;
-- the ability to leave or rematch;
-- fallback clues if communication stops;
-- an independent route to continue the activity.
-
-### Remaining concern
-
-The system should not punish or blame a participant who stops responding, since they may have legitimate reasons for leaving.
+**Remaining concern.** This test establishes the tested connection flow, not the safety or comfort of every match. Accept Match is an interface step, not a comprehensive server-enforced consent protocol. Leaving may take time to appear on the other device, and locking a phone can expire a session. We should explain waiting and disconnection states, permit an independent alternative, and avoid blaming someone who leaves. Automatic fallback clues after partner non-response are a proposal, not a confirmed feature.
 
 ---
 
-## 7. Privacy, Accounts and Personal Data
+## 7. Privacy, Anonymous Speech and Personal Data
 
-### Risk
+**Risk.** Interpretations and chat may reveal identity, beliefs or personal experiences even without a real name. Children and families need particular care: guest access is not age verification or permission to collect children's information.
 
-The latest digital flow includes account/login and profile features.
+**Current response.** Blind Eyes uses guest access through Supabase anonymous sign-in, so email registration is not required for this flow. Chat presents the participants as You and Anonymous Partner. Authentication state is held in the tab's sessionStorage. Room messages are stored in the backend, with access restricted to room members through database policies. The interface retrieves the latest 500 messages; older messages remain stored. The backend used in the final prototype was completed and refined by Iris.
 
-Persistent accounts may create unnecessary collection of personal information, activity histories, or identifiable contribution records.
-
-This creates greater privacy risk than the earlier anonymous paper prototype.
-
-### Design response
-
-The final prototype should minimise data collection and clearly distinguish between information needed for the experience and information that is optional.
-
-Where possible:
-
-- allow guest participation;
-- avoid displaying unnecessary personal information;
-- keep contributions anonymous or pseudonymous;
-- provide clear control over what is shared publicly.
-
-### Remaining concern
-
-Even anonymous contributions may become identifiable when combined with profile, location or activity history.
+**Remaining concern.** This is anonymity towards another visitor, not complete anonymity from the service operator. Technical user identifiers, room membership and messages still exist. Session expiry or leaving a room does not establish deletion of stored messages. Before wider deployment, the team and host must define retention, deletion/withdrawal, authorised administrator access and a plain-language privacy notice. We should minimise identifying details and avoid publicly exposing children's names, images or contact information. These are design responsibilities, not a claim of completed production privacy assurance.
 
 ---
 
-## 8. Live Gallery Chat and Unwanted Contact
+## 8. Unwanted Contact, Reporting, Muting and Blocking
 
-### Risk
+**Risk.** Matched chat and future public chat can enable harassment, offensive messages, unwanted contact or pressure to meet. Anonymous display may reduce social pressure while also weakening perceived accountability.
 
-Live Gallery Chat creates additional risks that were not present in the original asynchronous concept.
+**Current response.** Blind Eyes provides Report Partner and Leave Conversation. Incoming messages expose Report and Mute options. The report form offers reasons including harassment, discrimination, threats, sexual content, privacy violations and spam, with optional details. Sample visitor profiles also provide Block. Community guidelines prohibit harassment and sharing another person's private information.
 
-Possible issues include:
+**Actual scope.** Reports are saved locally in the browser, with a warning that they are not sent to a moderator. Report details can themselves contain sensitive information and may remain on a shared device. Mute hides messages locally; it does not stop a sender transmitting them. Local blocking of sample profiles does not establish server-side blocking or prevent future online rematching. The partner-level report uses the Anonymous Partner label, while message-level reports can capture a sender ID; a reliable moderator workflow still needs implementation.
 
-- unwanted messages;
-- harassment;
-- inappropriate content;
-- repeated contact;
-- disclosure of personal information;
-- pressure to meet strangers in person.
-
-### Design response
-
-A deployed system would require:
-
-- reporting and blocking functions;
-- moderation rules;
-- clear community expectations;
-- controls over who can contact whom;
-- minimal exposure of personal information.
-
-### Remaining concern
-
-Moderation itself introduces questions about who decides what is inappropriate and how legitimate disagreement is distinguished from harmful behaviour.
+**Further action.** Before public deployment, connect reports to a restricted moderation queue, define response responsibilities and escalation, and implement enforceable room/user controls. Explain what each safety control actually does. A report is an allegation, not proof of misconduct; moderation needs review and a way to address mistakes. For the current prototype, leaving a live conversation is an available immediate exit, but it is not a substitute for operational moderation.
 
 ---
 
-## 9. Visitor-Generated Content and Moderation
+## 9. Sharing Personal Views and Visitor-Generated Content
 
-### Risk
+**Risk.** Leave Your Eyes contributions, clues and chat may contain identifying, harmful, irrelevant or misleading material. Personal interpretation should not be ranked as objectively correct, and unpopular viewpoints should not be removed merely for disagreeing.
 
-Leave Your Eyes allows visitors to create clues, visual fragments and interpretations for others.
+**Current response.** Round 2 paper contribution sheets requested permission for anonymous reuse. The digital creator structures contributions around artwork details, short personal responses and clues. Current creator publication stays in browser-local storage; it does not automatically publish a new challenge to the online matching dataset. Existing demonstration perspectives should be distinguished from genuine participant contributions. Reporting controls demonstrate a safety route, with the local-only limits described above.
 
-Content may be:
-
-- offensive;
-- irrelevant;
-- misleading;
-- personally identifying;
-- intentionally disruptive.
-
-Anonymous participation may reduce social pressure but can also reduce accountability.
-
-### Design response
-
-- keep contributions artwork-specific;
-- provide reporting mechanisms;
-- apply clear content guidelines;
-- allow inappropriate content to be removed;
-- avoid ranking interpretations as objectively correct or incorrect.
-
-### Remaining concern
-
-Over-moderation could remove unusual or minority interpretations simply because they differ from dominant viewpoints.
+**Further action.** Paper-study consent does not authorise indefinite public reuse or cover online chat. Wider publication needs clear opt-in sharing, audience information, withdrawal/deletion and a content-review process. Private reflection should be distinguished from publishing. Preserve legitimate disagreement, provide artwork attribution and review sensitive content before public display. No operational server-side moderation or universal content-deletion feature is claimed here.
 
 ---
 
 ## 10. Interpretive Influence and Anchoring
 
-### Risk
+**Risk.** A prominent earlier comment can anchor a visitor's interpretation or imply that one reading is authoritative.
 
-Showing another visitor's interpretation too early may influence the current visitor before they have formed their own response.
+**Current response and limitation.** Iteration 2 deliberately placed independent interpretation before the social reveal. Current team Borrowed Eyes requires a personal comment before unlocking a clue, but browsing and detail pages already display the creator's perspective. These are different sequences: comment-before-clue does not fully preserve interpretation-before-any-social-view.
 
-It may also create the impression that an earlier or popular interpretation is more authoritative.
-
-### Design response
-
-A principle retained from earlier iterations is:
-
-> **Independent interpretation first.**
-
-Where relevant, visitors should have space to form their own response before seeing another person's interpretation.
-
-The design should also avoid presenting agreement as the goal.
-
-### Remaining concern
-
-Popularity metrics, ratings or highly visible comments could still create a majority effect even if interpretations are shown later.
+**Further action.** Explain this trade-off and test whether delaying or optionally revealing the creator's view better protects interpretive agency. Continue inviting different readings and separating artwork-identification accuracy from the value of a personal interpretation. Difficulty stars describe challenge difficulty, not the quality of a visitor's opinion.
 
 ---
 
@@ -310,23 +198,13 @@ The latest digital interface has not yet been fully evaluated for actual screen 
 
 ---
 
-## 13. Location and Gallery Safety
+## 13. Location Data and Gallery Safety
 
-### Risk
+**Risk.** Permission requests can suggest precise presence verification, while retaining coordinates or movement histories would create additional privacy risks. A visitor may also feel forced to grant location access to participate socially.
 
-Live and collaborative activities may depend on knowing whether a visitor is physically inside the gallery.
+**Current implementation.** The interface offers Allow Location and Not Now, with browsing and solo play available through limited access. The current requestLocation function invokes browser geolocation with high accuracy disabled. Its success callback sets an inside state but does not inspect coordinates or check a gallery boundary. Therefore successful permission is not reliable proof of physical gallery presence. In this function, coordinates are not added to app state or sent to the matching backend; a complete service-level data audit has not been performed.
 
-Fine-grained location tracking could introduce unnecessary surveillance or movement-history collection.
-
-### Design response
-
-The design should use the minimum location information required.
-
-Where possible, gallery presence or room selection should be confirmed without storing continuous movement histories.
-
-### Remaining concern
-
-The final technical implementation will determine whether location data is actually collected and how sensitive that data becomes.
+**Design response and remaining work.** Do not describe this gate as secure geofencing or as protection from off-site users. Explain the prototype behaviour, avoid unnecessary coordinate collection, and consider manual room selection or an appropriately designed venue check. A QR-code link alone is also not proof of physical presence because it can be shared. Future presence verification should retain only what is needed, avoid continuous movement tracking and clearly explain which activities need it.
 
 ---
 
@@ -389,7 +267,7 @@ The following principles should remain visible in future iterations:
 
 This ethics analysis reflects the current design and formative evaluation.
 
-Several ethical questions remain unresolved because the system has not been deployed publicly at scale. These include long-term moderation, real account data, location handling, accessibility across diverse visitor groups and actual behaviour in a busy gallery environment.
+The team-confirmed two-phone matching test establishes functional evidence for that flow, not validation of anonymity, reporting effectiveness, equal participation or safety at scale. Remaining work includes an operational reporting process, retention and withdrawal policies, honest location-access messaging, accessibility testing and observation in a busy gallery. The project team owns accurate prototype disclosures and further evaluation; a deployment partner would need to agree moderation duties, data stewardship and incident response before wider use.
 
 The Ethical Disclaimer is therefore treated as a **living document** that should be revisited as the prototype and deployment context change.
 
@@ -397,4 +275,14 @@ The Ethical Disclaimer is therefore treated as a **living document** that should
 
 ## AI Use
 
-Generative AI was used to assist with organising documentation and language editing. Final ethical interpretations and design decisions were reviewed by the team.
+Generative AI assisted documentation organisation and language editing, including this revision. This analysis uses team research, implementation evidence and the team-confirmed matching test. The team remains responsible for reviewing the final ethical assessment.
+
+## Implementation Evidence
+
+- [Blind Eyes matching and anonymous chat](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/core/blind-online.js)
+- [Partner options and match confirmation](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/pages/blind.js)
+- [Report form, local safety controls and team interaction](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/pages/borrow.js)
+- [Report storage and comment checks](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/core/events.js)
+- [Location permission and sample profiles](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/pages/community.js)
+- [Backend scope and data-access documentation](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md)
+- [Design Process Overview](https://github.com/iris0324/babear_deco3500/wiki/Design-Process-Overview)
