@@ -1,3 +1,4 @@
+
 # Internal Meeting Records
 
 This page documents key internal team discussions, decisions and coordination activities throughout the project.
@@ -222,6 +223,20 @@ The team conducted:
 
 The purpose was to investigate whether the new interaction structures could create more active perspective exchange than simply showing another visitor's interpretation.
 
+### Testing Scope and Participants
+
+Four participants took part in the Blind Eyes evaluation across four two-player rounds. Three of these participants also joined the Face-to-Face collaborative session. The two activities therefore involved overlapping participants rather than separate participant groups.
+
+The Blind Eyes observation records included:
+
+- **17** perspective initiations;
+- **17** interpretive explanations;
+- **21** substantive responses;
+- **10** perspective differences;
+- **14** newly noticed artwork details.
+
+These figures count observed interaction events, not individual participants or independently verified improvements in understanding. They help describe the types of communication observed, but do not establish that every exchange resulted in deeper perspective-taking.
+
 ### Key Observations
 Across the Blind Eyes rounds, the team recorded:
 
@@ -300,6 +315,19 @@ The team also retained an important principle from earlier iterations:
 
 > Social interaction should be available without making participation compulsory.
 
+### Relationship to the Final Four Features
+
+The interaction formats discussed during this refinement period were subsequently organised into four parallel main features in the final design:
+
+- **Borrow the Eyes:** solo and team-based artwork exploration, including individual contributions, clue unlocking and collaborative guessing;
+- **Blind Eyes:** paired interaction through asymmetric information, descriptions, questions and artwork guessing;
+- **Group Chat:** gallery-based communication, finding teammates and coordinating shared activities;
+- **Leave Your Eyes:** creating artwork challenges and contributing perspectives for future visitors.
+
+Solo and team play are participation modes within Borrow the Eyes, rather than separate main features. Similarly, the Face-to-Face collaborative testing activity informed team interaction design but was not presented as a fifth final feature.
+
+The four main features represent different opportunities for social participation, not four sequential design iterations.
+
 ### Next Steps
 - translate the revised interaction logic into detailed user flows;
 - refine how Play Alone and Play Together connect;
@@ -330,6 +358,10 @@ A new entry flow was developed around:
 - limited access when location is unavailable or the visitor is outside the gallery.
 
 This allowed the system to distinguish between general browsing and interactions that depend on physical gallery presence.
+
+**Implementation distinction.** The gallery-verification flow described above represents the intended interaction design at this stage. In the functional prototype, granting browser location permission does not itself verify that a visitor is physically inside a gallery. The current location request does not check the returned coordinates against a gallery boundary.
+
+Therefore, the interaction flow should not be interpreted as evidence of implemented geofencing. Reliable venue verification would require further technical development and evaluation.
 
 #### Borrowed Eyes
 Borrowed Eyes was expanded from a mainly asynchronous visitor-trace experience into a flexible interaction supporting:
@@ -420,6 +452,16 @@ Development included:
 - integrating the interaction structures developed through Iteration 3;
 - reviewing visual consistency and usability;
 - documenting setup and prototype structure for the repository.
+
+### Implementation Scope and Later Verification
+
+The functional prototype brought the four main features into a shared mobile-oriented interface, but their technical implementation was not identical.
+
+**Blind Eyes** included online partner matching and chat supported by a Supabase backend. Other interactions, including Borrow the Eyes team activities, wider Group Chat and Leave Your Eyes creator publication, were demonstrated primarily through browser-local prototype behaviour rather than a fully shared production service.
+
+In subsequent on-site verification, the team tested the online Blind Eyes entry and matching flow using two phones. Scanning the QR code opened the prototype, the participants successfully matched, and each could see the matched partner. This confirmed the tested connection flow, but did not constitute comprehensive validation of all multiplayer interactions, safety controls or backend behaviour.
+
+These differences in implementation maturity do not change the four features' equal status in the final design. They clarify what the proof of concept demonstrated and what would still require further development.
 
 ### Discussion & Decisions
 The team treated the final prototype as a **proof of concept**, rather than claiming that every production-level function had been fully implemented.
