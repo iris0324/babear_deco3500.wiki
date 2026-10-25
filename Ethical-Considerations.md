@@ -28,7 +28,7 @@ The design explores different levels of social participation:
 - independent exploration of visitor-created perspectives;
 - **Blind Eyes**, where two visitors exchange information and interpretations;
 - small-group collaborative artwork finding;
-- **Live Gallery Chat**;
+- **Group Chat**;
 - **Leave Your Eyes**, where visitors create content for future participants.
 
 The final prototype combines real online Blind Eyes matching and chat with local demonstrations of Borrowed Eyes teams, wider gallery chat and creator publication. These differences matter when assessing which safeguards actually operate. The analysis below separates current measures, their limits and proposed improvements.
