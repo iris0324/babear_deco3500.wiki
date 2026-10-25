@@ -11,20 +11,49 @@
 
 ## Project Overview
 
-**Borrowed Eyes** is a social and contextual gallery experience exploring how artworks can become shared starting points for observation, interpretation and communication.
+**Borrowed Eyes** is a social and contextual gallery experience exploring how artworks can become shared starting points for observation, interpretation, communication, and collaboration.
 
-Our project began by investigating how casual and less-experienced gallery visitors form interpretations of artworks and how other visitors' perspectives might support reflection without distracting attention from the physical gallery experience.
+Our project began by investigating how casual and less-experienced gallery visitors form interpretations of artworks, and how other visitors' perspectives might support reflection without distracting attention from the physical gallery experience.
 
-Across multiple design iterations, the project evolved from individual interpretation prompts into a system supporting different levels of social participation.
+Across multiple design iterations, the project evolved from individual interpretation prompts into an experience supporting different forms and levels of social participation.
 
-The current design explores:
+Our central design question is:
 
-- **Borrowed Eyes** — visitors explore details and perspectives left by others, either independently or collaboratively.
-- **Blind Eyes** — two visitors exchange information and interpretations to identify an artwork.
-- **Collaborative / Face-to-Face interaction** — small groups share different clues, negotiate possibilities and make joint decisions.
-- **Leave Your Eyes** — visitors contribute a visual detail and personal perspective for future participants.
+**How might social and mobile computing help gallery visitors discover and exchange different perspectives on artworks while respecting their individual preferences for social participation?**
 
-The overall design goal is to support **perspective exchange and meaningful gallery engagement while allowing visitors to choose how socially involved they want to be**.
+The final design consists of four parallel main features:
+
+- **Borrow the Eyes** — visitors explore artwork details, clues, and perspectives left by others, either independently or collaboratively.
+- **Blind Eyes** — two visitors exchange descriptions, questions, and interpretations to identify an artwork.
+- **Group Chat** — visitors communicate with others, find teammates, organise groups, and coordinate shared gallery activities.
+- **Leave Your Eyes** — visitors create artwork-based challenges by contributing images, clues, questions, and personal interpretations.
+
+These four features are equally important parts of the final concept. They provide different ways to participate rather than forming a required sequence or a hierarchy of features.
+
+The project aims to use mobile interaction to encourage visitors to return their attention to physical artworks while creating opportunities to encounter and respond to other people's perspectives.
+
+---
+
+## Design Context and Research Findings
+
+Our design was informed by academic literature, gallery visitor interviews, questionnaires, paper prototypes, and formative user testing.
+
+Several important findings shaped the project:
+
+- **Visitors may feel uncertain about interpreting artworks.** Prompts and other people's observations can provide starting points for personal interpretation.
+- **Different perspectives can encourage closer observation.** Encountering another visitor's interpretation may reveal artwork details or meanings that were not initially noticed.
+- **Visitors have different social preferences.** Some prefer quiet, independent exploration, while others are interested in discussion or collaborative activities.
+- **Communication does not automatically produce deeper understanding.** Exchanging clues and completing a shared task may not lead to discussion of different personal interpretations.
+- **Mobile technology should support physical gallery engagement.** Digital activities should encourage visitors to observe and revisit artworks rather than remain focused on their screens.
+
+A questionnaire involving **30 respondents** helped us understand preferences for social participation:
+
+- **21 out of 30 respondents (70%)** enjoyed viewing artworks quietly.
+- **9 out of 30 respondents (30%)** felt confident sharing their interpretations with others.
+
+These findings reinforced the importance of providing flexible social participation rather than assuming that every visitor wants direct interaction with strangers.
+
+---
 
 ## Design Evolution
 
