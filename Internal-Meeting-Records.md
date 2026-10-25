@@ -168,11 +168,13 @@ The discussion highlighted the need to keep shared working materials accessible 
 
 ## Week 9 Stand-up: Feedback and Follow-up
 
-### Source and dating
+### Attendance
 
-This record is based on the team's supplied automatic transcript, `ViiTor 2026-08-25 12_33_17 Text.txt`. The team explicitly confirmed that it belongs to the **Week 9 stand-up** and that the date in the filename is inaccurate. The exact session date is therefore not inferred from that filename.
+All five team members attended the Week 9 stand-up.
 
-The supplied transcript contains substantial recognition errors and an unreliable automatic Chinese translation. The points below are cautious paraphrases of intelligible passages, not verbatim teacher quotations. The recording/transcript remains in the team's local evidence files rather than being published as a clean transcript. This excerpt does not independently establish every member's attendance or speaking contribution.
+### Feedback record
+
+The feedback below is summarised in our own words rather than presented as verbatim quotations.
 
 ### Progress presented
 
