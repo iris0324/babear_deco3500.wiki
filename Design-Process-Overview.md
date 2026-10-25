@@ -3,7 +3,7 @@
 ## Project access
 
 - [Tradeshow poster](https://github.com/iris0324/babear_deco3500/blob/main/docs/Poster/poster.png) · [Poster and promotional materials](https://github.com/iris0324/babear_deco3500/tree/main/docs/Poster)
-- [Prototype source and local setup](https://github.com/iris0324/babear_deco3500/tree/main/Prototype/functional-prototype): serve this folder locally, open `index.html`, and use the Guest entry. See [Blind Eyes online setup](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md) for multiplayer requirements. Final deployment and device testing remain to be confirmed.
+- [Prototype source and local setup](https://github.com/iris0324/babear_deco3500/tree/main/Prototype/functional-prototype): serve this folder locally, open `index.html`, and use the Guest entry. See [Blind Eyes online setup](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md) for multiplayer requirements. The team confirmed on-site online testing with two phones: scanning the QR code opened the prototype, and the two participants successfully matched and could see their partner.
 - [Ethical Considerations](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations) · [Internal Meeting Records](https://github.com/iris0324/babear_deco3500/wiki/Internal-Meeting-Records)
 
 ## Project summary
@@ -55,11 +55,13 @@ The latest design offers independent or team-based Borrowed Eyes, paired **Blind
 
 *Figure 3. Solo and team routes expand participation choices. This design flow is not evidence that every feature is implemented or validated.*
 
-The revised flow also exposes unresolved requirement tensions:
+In team-based Borrowed Eyes, each participant writes a personal interpretation to unlock one private clue, then shares that clue with the group before a collective guess. The implementation requires every player to comment before a formal answer. See the [Borrowed Eyes interface](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/pages/borrow.js) and [submission checks](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/core/events.js).
+
+The requirements therefore need a mode-specific reading:
 
 | Requirement | Current review |
 |---|---|
-| ER1 | Browsing previous perspectives before responding conflicts with the earlier independent-first sequence. This needs an explicit sequencing decision and further testing. |
+| ER1 | Team play requires a personal interpretation before unlocking a clue. However, the browsing/detail pages already show the creator’s perspective. Comment-before-clue is implemented; the original interpretation-before-any-social-view sequence is not fully preserved. |
 | ER2/ER4 | Round 2 supports testing re-observation and contrasting interpretations further. |
 | ER3 | Solo offers an alternative to direct interaction, but requiring comments to unlock team clues may still create pressure. Mode choice alone does not establish comfort. |
 | ER5/ER6 | Brief screen use, sharing consent and privacy controls still need digital evaluation. |
@@ -85,10 +87,10 @@ Ethical considerations also constrain the experience. Round 2 contribution sheet
 | Component | Documented status |
 |---|---|
 | Borrowed Eyes, creator and gallery interfaces | Browser-based proof of concept; local interactions do not establish shared persistence. |
-| Blind Eyes multiplayer | Supabase integration and setup are documented; successful deployment and real-device multiplayer validation still require confirmation. |
+| Blind Eyes multiplayer | Iris completed and refined the backend. The team confirmed successful on-site online testing with two phones: QR-code access, partner matching and visibility of the matched partner. This confirms that tested flow, without claiming every feature was evaluated. |
 | Accounts, location verification and wider chat | Interface flows or demonstrations should not be treated as validated production services. |
 
-Small samples, self-reported survey preferences, missing observations and no controlled mode comparison limit our conclusions. Long-term participation, moderation, accessibility and screen attention need further study. The next priority is to verify the exhibited build and test whether its social interactions redirect attention to art and support reciprocal exchange.
+Small samples, self-reported survey preferences, missing observations and no controlled mode comparison limit our conclusions. Long-term participation, moderation, accessibility and screen attention need further study. The next evaluation priority is to test whether the implemented social interactions redirect attention to art and support reciprocal exchange.
 
 ## 8. Team contributions
 
