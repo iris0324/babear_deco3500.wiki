@@ -3,6 +3,8 @@
 
 ## Project access
 
+- [Open the online prototype](https://iris0324.github.io/babear_deco3500/)
+
 - [Tradeshow poster](https://github.com/iris0324/babear_deco3500/blob/main/docs/Poster/poster.png) · [Poster and promotional materials](https://github.com/iris0324/babear_deco3500/tree/main/docs/Poster)
 - [Prototype source and local setup](https://github.com/iris0324/babear_deco3500/tree/main/Prototype/functional-prototype): serve this folder locally, open `index.html`, and use the Guest entry. See [Blind Eyes online setup](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md) for multiplayer requirements. The team confirmed on-site online testing with two phones: scanning the QR code opened the prototype, and the two participants successfully matched and could see their partner.
 - [Ethical Considerations](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations) · [Internal Meeting Records](https://github.com/iris0324/babear_deco3500/wiki/Internal-Meeting-Records)
@@ -30,7 +32,7 @@ Our central design challenge is not simply to increase the quantity of social in
 
 Five fully documented semi-structured gallery interviews identified uncertainty about interpreting art, interest in others' viewpoints and discomfort with forced conversation.
 
-Literature on visitor-generated perspectives and interpersonal museum experiences provided a rationale for letting one visitor influence another's encounter. These sources inform the concept without validating our exact game rules.
+Research on visitor-generated contextual information suggests that other visitors' responses can support comparison and alternative ways of appreciating artworks ([Yi et al., 2022](#references)). Work on interpersonal museum experiences also examines how one visitor can shape another person's encounter ([Ryding et al., 2021](#references)). These sources provide a rationale for our concept without validating its exact game rules.
 
 See [research documentation](https://github.com/iris0324/babear_deco3500/tree/main/docs/Research).
 
@@ -71,7 +73,7 @@ This table represents a traceable design rationale, not proof that every feature
 
 ## 2. Iteration 1: Art Persona
 
-Art Persona used prompts about mood, detail and story to support interpretation without art-history knowledge.
+Art Persona used prompts about mood, detail and story to support interpretation without art-history knowledge. The rationale for accessible prompts draws on ARTeMuse, which explored structured activities for beginning art viewers ([Shaer et al., 2011](#references)); that study did not evaluate our Art Persona concept.
 
 The initial interaction encouraged visitors to observe an artwork, respond to accessible prompts and reflect on their own interpretations. The concept also provided ways to encounter other visitors' responses.
 
@@ -373,7 +375,7 @@ These limitations define the next questions for evaluation rather than invalidat
 
 ### 6.1 Social interaction and information asymmetry
 
-As an explicit reading of the current design, the asymmetric-interaction framework of **Bréhault et al. (2025)** helps identify who can access which information:
+As an explicit reading of the current design, the asymmetric-interaction framework of **[Bréhault et al. (2025)](#references)** helps identify who can access which information:
 
 - a previous visitor's trace or interpretation;
 - the Eye / Describer's privileged view of an artwork;
@@ -390,7 +392,7 @@ Our [literature synthesis](https://github.com/iris0324/babear_deco3500/blob/main
 
 ### 6.2 Distinguishing communication, cooperation and collaboration
 
-The design process also highlighted the importance of distinguishing different forms of social interaction.
+The design process also highlighted the importance of distinguishing different forms of social interaction. The descriptions below are working distinctions used to analyse this project, rather than a validated scale of social depth or a claim that every activity belongs to only one category.
 
 **Communication** can occur when visitors exchange observations or interpretations asynchronously, as demonstrated by the Iteration 2 Borrowed Eyes concept.
 
@@ -420,7 +422,7 @@ Different social preferences also create a tension between encouraging interacti
 
 These remain linked design and ethics questions; a full ethics-framework assessment belongs on the [dedicated page](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations).
 
-The ethical analysis should be understood as ongoing design reflection rather than proof that all risks have been resolved.
+The ethical analysis should be understood as ongoing design reflection rather than proof that all risks have been resolved. The dedicated ethics page applies the Ethical Disclaimer tool, which asks designers to identify affected stakeholders, potential harms and the responsibilities they accept ([Ethics for Designers, n.d.](#references)).
 
 ## 7. Prototype scope and limitations
 
@@ -481,6 +483,22 @@ Responsibilities overlapped; all members participated in testing and design disc
 | Xinyue Chang (Ivy) | Team coordination, concept and interaction design, prototype development and visual refinement; poster design. |
 
 See the [repository](https://github.com/iris0324/babear_deco3500), evaluation records and [meeting records](https://github.com/iris0324/babear_deco3500/wiki/Internal-Meeting-Records) for supporting activity.
+
+## References
+
+Bréhault, V., Dubois, E., Prouzeau, A., & Serrano, M. (2025). A systematic literature review to characterize asymmetric interaction in collaborative systems. In *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*. Association for Computing Machinery. [https://doi.org/10.1145/3706598.3713129](https://doi.org/10.1145/3706598.3713129)
+
+Ethics for Designers. (n.d.). *Ethical disclaimer*. [https://www.ethicsfordesigners.com/ethical-disclaimer](https://www.ethicsfordesigners.com/ethical-disclaimer)
+
+Ryding, K., Spence, J., Løvlie, A. S., & Benford, S. (2021). Interpersonalizing intimate museum experiences. *International Journal of Human–Computer Interaction, 37*(12), 1151–1172. [https://doi.org/10.1080/10447318.2020.1870829](https://doi.org/10.1080/10447318.2020.1870829)
+
+Shaer, O., Olson, J., Edwards, M., & Valdes, C. (2011). Art App-reciation: Fostering engagement and reflection in museums through a social-mobile application. In *Museums and the Web 2011*. [Conference paper](https://museumsandtheweb.com/mw2011/papers/art_app_reciation_fostering_engagement_and_ref.html)
+
+Yi, T., Lee, H.-Y., Yum, J., & Lee, J.-H. (2022). The influence of visitor-based social contextual information on visitors’ museum experience. *PLOS ONE, 17*(5), Article e0266856. [https://doi.org/10.1371/journal.pone.0266856](https://doi.org/10.1371/journal.pone.0266856)
+
+### Project evidence
+
+Interview findings, survey percentages and prototype observation counts reported above are the team's primary research, not findings from the publications listed here. Their evidence is available in the [five interview records](https://github.com/iris0324/babear_deco3500/blob/main/docs/Research/Iteration1/interview-round-1.md), [survey findings](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_3/Survey_Findings.md), [Round 2 findings](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_2/Borrowed_Eyes_Round_2_Testing_Findings.md) and [Round 3 testing results](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_3/Testing_Results.md).
 
 ## AI use
 
