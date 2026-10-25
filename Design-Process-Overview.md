@@ -1,48 +1,24 @@
-
 # Design Process Overview
 
 ## Project access
 
-- [Open the online prototype](https://iris0324.github.io/babear_deco3500/)
-
-- [Tradeshow poster](https://github.com/iris0324/babear_deco3500/blob/main/docs/Poster/poster.png) · [Poster and promotional materials](https://github.com/iris0324/babear_deco3500/tree/main/docs/Poster)
-- [Prototype source and local setup](https://github.com/iris0324/babear_deco3500/tree/main/Prototype/functional-prototype): serve this folder locally, open `index.html`, and use the Guest entry. See [Blind Eyes online setup](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md) for multiplayer requirements. The team confirmed on-site online testing with two phones: scanning the QR code opened the prototype, and the two participants successfully matched and could see their partner.
+- [Online prototype](https://iris0324.github.io/babear_deco3500/) · [Tradeshow poster](https://github.com/iris0324/babear_deco3500/blob/main/docs/Poster/poster.png)
+- [Source and local setup](https://github.com/iris0324/babear_deco3500/tree/main/Prototype/functional-prototype) · [Blind Eyes online setup](https://github.com/iris0324/babear_deco3500/blob/main/supabase/BLIND_EYES_SETUP.md). For local use, serve the prototype folder, open `index.html` and select Guest.
 - [Ethical Considerations](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations) · [Internal Meeting Records](https://github.com/iris0324/babear_deco3500/wiki/Internal-Meeting-Records)
 
 ## Project summary
 
-**Borrowed Eyes** explores how visitors' observations can help others engage with physical artworks. We investigated interpretation confidence, social comfort and mobile distraction through research, prototypes and formative evaluation.
+**Borrowed Eyes** explores how visitors' observations can help others engage with physical artworks. We investigated interpretation confidence, social comfort and mobile distraction through research, prototypes and formative evaluation. The design developed through **Art Persona → Borrowed Eyes → Flexible Social Participation**: from supporting personal reflection, to exchanging perspectives asynchronously, to exploring shared tasks and paired communication.
 
-Our design developed from **Art Persona**, which primarily supported individual interpretation, to **Borrowed Eyes**, which enabled asynchronous communication through visitor-generated perspectives. We subsequently explored collaborative artwork finding and asymmetric paired interaction, leading to a final concept centred on **flexible social participation**.
+The final concept offers four parallel features: **Borrow the Eyes**, **Blind Eyes**, **Group Chat** and **Leave Your Eyes**. These provide independent, paired, group and creator-based participation. They are equally important parts of the concept, rather than successive stages or a hierarchy controlled by Group Chat. Their implementation and evaluation status differ.
 
-The final design consists of four parallel main features:
-
-1. **Borrow the Eyes** — independent or team-based artwork exploration through visual fragments, clues and personal interpretations.
-2. **Blind Eyes** — paired communication through asymmetric information, descriptions, questions and artwork guessing.
-3. **Group Chat** — direct communication between gallery visitors, including finding teammates and coordinating shared activities.
-4. **Leave Your Eyes** — creating artwork-based challenges and leaving personal perspectives for future visitors.
-
-These four features are equally important parts of the final design. They are not four successive stages that every visitor must complete, and Group Chat is not a parent system controlling the other features.
-
-Our central design challenge is not simply to increase the quantity of social interaction. It is to explore how different interaction structures might encourage visitors to observe artworks, encounter alternative interpretations, communicate, cooperate and potentially develop a better understanding of other people's perspectives.
-
-**Reciprocal understanding remains a design goal; our formative tests do not establish lasting social connection or deep mutual understanding.**
+Our challenge is to support observation, communication and cooperation while keeping the physical artwork central. Reciprocal understanding remains a design goal; our tests do not establish lasting social connection or deep mutual understanding.
 
 ## 1. Research and experience requirements
 
-Five fully documented semi-structured gallery interviews identified uncertainty about interpreting art, interest in others' viewpoints and discomfort with forced conversation.
+Five documented semi-structured gallery interviews identified uncertainty about interpreting art, interest in others' viewpoints and discomfort with forced conversation. Research on visitor-generated contextual information suggests that others' responses can support comparison and alternative ways of appreciating artworks ([Yi et al., 2022](#references)). Research on interpersonal museum experiences also examines how one visitor can shape another's encounter ([Ryding et al., 2021](#references)). These studies provide a rationale for our concept, without validating its specific game rules.
 
-Research on visitor-generated contextual information suggests that other visitors' responses can support comparison and alternative ways of appreciating artworks ([Yi et al., 2022](#references)). Work on interpersonal museum experiences also examines how one visitor can shape another person's encounter ([Ryding et al., 2021](#references)). These sources provide a rationale for our concept without validating its exact game rules.
-
-See [research documentation](https://github.com/iris0324/babear_deco3500/tree/main/docs/Research).
-
-Our opportunity became:
-
-**How might visitors exchange interpretations while keeping the physical artwork central?**
-
-As the design developed, this opportunity was further considered in relation to different levels of social participation: how could visitors communicate and collaborate around artworks without requiring everyone to interact in the same way?
-
-### Initial experience requirements
+Our opportunity became: **How might visitors exchange interpretations while keeping the physical artwork central?** We subsequently explored how visitors could communicate and collaborate without requiring everyone to participate in the same way. See [research documentation](https://github.com/iris0324/babear_deco3500/tree/main/docs/Research).
 
 | ID | Initial experience requirement |
 |---|---|
@@ -53,255 +29,102 @@ As the design developed, this opportunity was further considered in relation to 
 | ER5 | Keep digital interaction brief and redirect attention to the artwork. |
 | ER6 | Control whether contributions are shared, with privacy and anonymity considered. |
 
-These requirements provided a basis for developing and evaluating our concepts. They were not treated as a checklist automatically satisfied by adding features. Later testing and implementation revealed tensions between several requirements, particularly independent interpretation, optional participation and contribution-based game mechanics.
+These requirements guided design and evaluation. Later implementation revealed tensions between independent interpretation, voluntary participation and contribution-based game mechanics. We therefore review requirements against specific interactions rather than treating the presence of features as evidence of success.
 
-### Connecting research findings to design decisions
+### Connecting evidence to design decisions
 
-The following table summarises how research and formative observations informed the development of the experience.
+| Evidence | Design response | Question carried forward |
+|---|---|---|
+| Interviews identified uncertainty about interpretation. | Art Persona used mood, detail and story prompts. | How could individual reflection become visitor-to-visitor exchange? |
+| Interviews and literature suggested value in others' perspectives; Round 2 suggested these could redirect attention. | Borrowed Eyes combined fragments, clues, personal interpretation, comparison and contribution. | Could visitors ask follow-up questions or make decisions together? |
+| Collaborative exploration introduced complementary clues and shared goals. | Borrow the Eyes offered Solo and Team Play. | Would cooperation extend beyond exchanging task information? |
+| Survey responses indicated different social preferences and limited confidence sharing interpretations. | Four parallel features offered different participation choices. | Would these choices feel comfortable and accessible in practice? |
+| Round 3 recorded explanations, responses, perspective differences and newly noticed details. | Blind Eyes explored descriptions and questions between complementary roles. | Would exchanges change participants' interpretations? |
+| A quieter Face-to-Face participant found contributing difficult. | We considered structured contributions and lower-pressure opportunities. | How could participation avoid pressure and unequal influence? |
 
-| Research or evaluation evidence | Design implication | Design response | Remaining limitation |
-|---|---|---|---|
-| Gallery interviews identified uncertainty about interpreting artworks. | Visitors may benefit from accessible prompts rather than requiring art-history expertise. | Art Persona introduced mood, detail and story prompts. | Prompts alone did not create a strong visitor-to-visitor relationship. |
-| Interviews and literature suggested value in encountering other visitors' perspectives. | One visitor's interpretation could influence another visitor's observation. | Iteration 2 Borrowed Eyes introduced artwork fragments, clues, interpretation, comparison and contribution. | Asynchronous exchange offered limited immediate follow-up or joint decision-making. |
-| Round 2 findings suggested that another perspective could redirect attention to artwork details. | Social perspectives could support re-observation even without agreement. | We retained perspective comparison and the return to the physical artwork as important design principles. | Paper testing did not establish the effectiveness of the final digital experience. |
-| Collaborative concept development explored clue sharing and shared decisions. | Different contributions could create interdependence and reasons to communicate. | Borrow the Eyes developed Solo and Team Play, including individual clue unlocking and team discussion. | Exchanging task information does not necessarily produce deeper interpretive discussion. |
-| The exploratory survey showed different social preferences and limited confidence in sharing interpretations. | One compulsory social mode would not suit all visitors. | The final concept offers independent, paired, group and creator-based participation through four parallel features. | Providing choices does not prove that each mode is comfortable or accessible. |
-| Round 3 Blind Eyes testing recorded explanations, responses, perspective differences and newly noticed details. | Asymmetric information and questioning could create opportunities for interpretive exchange. | Blind Eyes retained complementary roles, descriptions, questions and progressive clues. | Recorded communication events do not establish the depth or long-term impact of understanding. |
-| A quieter participant found it difficult to contribute during Face-to-Face testing. | Group structures should consider unequal influence and participation pressure. | We considered structured contributions and lower-pressure interaction opportunities. | Mandatory comments and group decision-making can still create pressure or exclusion. |
-
-This table represents a traceable design rationale, not proof that every feature has been fully validated. Where the evidence is formative or exploratory, we treat the corresponding design response as a hypothesis requiring further evaluation.
+These responses are design hypotheses informed by formative evidence. The following sections explain how the interaction structures changed and what remained unresolved.
 
 ## 2. Iteration 1: Art Persona
 
-Art Persona used prompts about mood, detail and story to support interpretation without art-history knowledge. The rationale for accessible prompts draws on ARTeMuse, which explored structured activities for beginning art viewers ([Shaer et al., 2011](#references)); that study did not evaluate our Art Persona concept.
+Art Persona used mood, detail and story prompts to support interpretation without requiring art-history knowledge. Accessible prompts drew on ARTeMuse, which explored structured activities for beginning art viewers ([Shaer et al., 2011](#references)); that study did not evaluate our concept. Visitors observed artworks, responded to prompts and reflected on their interpretations, with opportunities to encounter others' responses.
 
-The initial interaction encouraged visitors to observe an artwork, respond to accessible prompts and reflect on their own interpretations. The concept also provided ways to encounter other visitors' responses.
-
-However, design reflection identified a weak social structure: visitors could receive a Persona result without another visitor meaningfully affecting their gallery experience.
-
-Although the concept supported individual reflection, it did not yet provide a strong mechanism through which visitors could communicate, respond to one another or build on another person's contribution.
-
-We therefore shifted from classifying visitors towards making **one visitor's observation shape another's search and attention**.
-
-The important design change was not simply adding more content. It was changing the role of visitor-generated interpretations from passive responses into resources that could influence another visitor's experience.
+Design reflection identified a weak social structure: visitors could receive a Persona result without another visitor affecting their experience. The next iteration therefore made **one visitor's observation shape another's search and attention**. Visitor-generated interpretations became resources for someone else's exploration, extending the earlier emphasis on personal reflection.
 
 ![Art Persona interaction flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_2/images/art-persona-flow.png)
 
 *Figure 1. Early prompts supported individual interpretation; the next concept strengthened the visitor-to-visitor relationship.*
 
-[Iteration 1 documentation](https://github.com/iris0324/babear_deco3500/blob/main/docs/Design/Design_Iteration_1.md)
-
-### Reflection and transition
-
-Art Persona helped us explore how to lower the barrier to personal interpretation, but it raised a further question:
-
-**How could one visitor's interpretation become the starting point for another visitor's observation, exploration and response?**
-
-This question informed Iteration 2.
+The transition question was: **How could one visitor's interpretation become the starting point for another visitor's observation and response?** See [Iteration 1 documentation](https://github.com/iris0324/babear_deco3500/blob/main/docs/Design/Design_Iteration_1.md).
 
 ## 3. Iteration 2: Borrowed Eyes
 
-The paper prototype used an asynchronous loop:
-
-**Choose → Find → Interpret → Compare → Re-observe → Contribute**
-
-Visitors followed a fragment and clue, recorded their own interpretation, then encountered a previous perspective and left a trace for someone else.
-
-In this interaction, a creator selected an artwork or artwork fragment and provided a clue and personal perspective. A later visitor used this information to find the artwork, form an interpretation, compare perspectives and contribute a response.
-
-This established an **asynchronous form of visitor-to-visitor communication mediated by the artwork**.
-
-The previous visitor's contribution was not simply background information. It could influence what the next visitor searched for, noticed and considered.
+The paper prototype used an asynchronous loop: **Choose → Find → Interpret → Compare → Re-observe → Contribute**. A creator selected an artwork or fragment and supplied a clue and personal perspective. A later visitor followed these traces, found the artwork, recorded an independent interpretation, compared perspectives and contributed a response for someone else.
 
 ![Borrowed Eyes interaction flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_2/images/borrowed-eyes-flow.png)
 
 *Figure 2. Independent interpretation precedes the social reveal; contribution continues the exchange across visits.*
 
-### What Iteration 2 achieved
+This structure supported **asynchronous visitor-to-visitor communication mediated by the artwork**. Visitors could encounter a subjective interpretation, compare it with their own and continue the exchange without meeting simultaneously. Another visitor's contribution could influence what they searched for or noticed.
 
-An important outcome of Iteration 2 was that it already supported genuine communication.
+Round 2 findings suggested that another perspective could redirect attention even when a visitor's interpretation stayed the same. Agreement was therefore unnecessary for a contribution to be useful. This directed our attention towards perspective expansion, re-observation and clearer progressive clues. Paper testing could not establish mobile distraction or comfort with digital sharing. See [Round 2 evidence and requirement review](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_2/Borrowed_Eyes_Round_2_Testing_Findings.md).
 
-Visitors could encounter another person's subjective interpretation, compare it with their own understanding and leave a contribution that could continue the exchange.
-
-The value of this interaction should not be described as an absence of social engagement. Rather, it demonstrated that communication could take place asynchronously without requiring visitors to meet or speak at the same time.
-
-Round 2 findings suggested that another perspective could redirect attention even when the visitor's interpretation stayed the same.
-
-Disagreement could still be useful: visitors did not need to reach the same conclusion for another person's contribution to affect their observations.
-
-This shifted our focus towards **perspective expansion and re-observation**, with clearer progressive clues.
-
-Paper testing could not establish mobile distraction or digital sharing comfort.
-
-See [Round 2 evidence and requirement review](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_2/Borrowed_Eyes_Round_2_Testing_Findings.md).
-
-### What remained limited
-
-Although Borrowed Eyes supported communication, its asynchronous structure offered relatively limited opportunities for:
-
-- immediate follow-up questions;
-- real-time discussion of different interpretations;
-- shared decision-making;
-- negotiation between participants;
-- interdependence during a common task.
-
-These were limitations in the **form and possible depth of interaction**, not evidence that Iteration 2 had failed to create communication.
-
-The next design challenge was therefore:
-
-**How might visitors move from encountering another person's perspective towards actively communicating and working with others, while preserving the value of individual interpretation?**
-
-This question informed the collaborative and paired interaction concepts explored during Iteration 3.
+The asynchronous structure nevertheless limited immediate questions, real-time discussion, negotiation and shared decisions. The next challenge was to extend existing communication towards active cooperation while preserving individual interpretation. This informed the collaborative and paired concepts in Iteration 3.
 
 ## 4. Iteration 3: Flexible social participation
 
-An exploratory survey of **30 respondents** found that **21/30 (70%)** enjoyed quiet artwork viewing, while **9/30 (30%)** felt confident sharing interpretations.
+An exploratory survey of **30 respondents** found that **21/30 (70%)** enjoyed quiet artwork viewing, while **9/30 (30%)** felt confident sharing interpretations. Communication difficulty, unresponsive partners and dominant members were concerns. These self-reported preferences supported offering alternatives to compulsory interaction, but did not establish those alternatives' effectiveness. See [survey findings](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_3/Survey_Findings.md).
 
-Communication difficulty, unresponsive partners and dominant members were concerns.
+### 4.1 Collaborative Borrowed Eyes
 
-These self-reported preferences informed alternative participation modes; they do not establish their effectiveness.
+We explored Solo and Team Play to make contributions useful within a shared artwork-finding task. Team members could hold complementary clues, exchange observations and coordinate a collective answer. This extended the earlier asynchronous relationship into interaction where participants could influence one another during the same activity.
 
-See [survey findings](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_3/Survey_Findings.md).
+In the implemented team flow, **each participant writes a personal interpretation to unlock one private clue, then shares that clue with the group before a collective guess**. Every player must comment before a formal answer. These mechanics create a reason to contribute, but mandatory comments can conflict with low-pressure participation. Equal comment counts also do not guarantee equal influence over decisions.
 
-The survey reinforced an important design principle: encouraging social engagement should not mean requiring all visitors to interact with strangers or participate in groups.
-
-At the same time, the limitations identified in earlier concepts encouraged us to explore interaction structures in which visitors' contributions could become more interdependent.
-
-### 4.1 Collaborative Borrowed Eyes: From sharing perspectives to shared tasks
-
-We explored how Borrowed Eyes could support more active cooperation by introducing individual and team-based participation.
-
-In the collaborative concept, participants could contribute observations, receive different clues, share information and work towards a common artwork-finding goal.
-
-This changed the social relationship between participants.
-
-In Iteration 2, a previous visitor's interpretation influenced a later visitor asynchronously.
-
-In collaborative Borrowed Eyes, participants could influence one another during a shared task. Different members could hold complementary information, making communication and coordination useful for progressing together.
-
-This introduced opportunities for:
-
-- **Communication:** exchanging comments, observations and clues;
-- **Cooperation:** contributing information towards a common goal;
-- **Coordination:** deciding how and when to share information or submit an answer;
-- **Collaboration:** jointly discussing possibilities and working towards a shared outcome.
-
-However, the development of collaborative play raised a further limitation.
-
-**Successfully finding the artwork together does not necessarily mean that participants understand one another's interpretations.**
-
-A group may exchange only the clues required to identify the correct artwork. Participants may cooperate effectively while paying relatively little attention to why others noticed particular details or experienced different emotions.
-
-This distinction became important in our subsequent design exploration.
-
-### 4.2 Blind Eyes: Using information asymmetry to encourage interpretation and questioning
-
-Blind Eyes explores a different interaction structure through two complementary roles:
-
-- **Eye / Describer:** Can see the target artwork and communicate its visual details, observations and subjective impressions.
-- **Finder / Guesser:** Cannot initially see the target artwork and must ask questions, interpret descriptions and make guesses.
-
-The participants have access to different information and therefore have reasons to communicate.
-
-Unlike an interaction based entirely on fixed clues, the Describer can choose how to explain the artwork, while the Guesser can respond with questions.
-
-The interaction can involve objective descriptions, such as colour or composition, as well as subjective impressions, such as whether an artwork feels warm, tense or peaceful.
-
-These descriptions may be understood differently by different participants.
-
-This creates opportunities to explore not only **what the artwork is**, but also **how and why two people may experience it differently**.
-
-Our design intention was to support more interpretive exchange rather than treating the number of messages or the correct answer as sufficient evidence of meaningful interaction.
-
-However, information asymmetry does not automatically guarantee deeper understanding. Participants may still focus primarily on completing the guessing task.
-
-The effectiveness of this approach therefore requires evaluation of the content and consequences of communication, not simply whether communication occurs.
-
-### 4.3 Face-to-Face collaborative exploration
-
-Face-to-Face testing explored shared clues, negotiation and joint decisions in a small-group setting.
-
-This activity provided a way to examine how participants communicate and coordinate when working towards a common goal.
-
-It also highlighted a limitation of group interaction: some participants may find it harder to contribute when others speak more confidently or take a dominant role.
-
-Face-to-Face was an evaluated collaborative interaction concept. It should not be confused with **Group Chat**, which is one of the four parallel features presented in the final design.
-
-The findings informed our reflection on team play, participation equality and the relationship between shared task completion and interpretive exchange.
-
-### 4.4 Final integration: Four parallel main features
-
-The final design combines different social interaction opportunities into **four parallel main features**.
-
-These features are not a hierarchy and do not require visitors to follow one fixed sequence.
-
-| Main feature | Intended visitor experience | Social and mobile computing focus |
-|---|---|---|
-| **Borrow the Eyes** | Explore artworks through cropped images, clues and visitor perspectives, independently or in teams. | Asynchronous perspective sharing, observation, communication and collaborative discovery. |
-| **Blind Eyes** | Two visitors communicate through asymmetric information, descriptions, questions and artwork guessing. | Paired communication, questioning and opportunities for interpretive exchange. |
-| **Group Chat** | Communicate with other gallery visitors, find teammates, organise groups and coordinate shared activities. | Direct social connection, communication and coordination. |
-| **Leave Your Eyes** | Create artwork-based challenges by selecting images, leaving clues and interpretations, and setting questions. | Visitor-generated content and asynchronous contribution for future experiences. |
-
-Each feature provides a distinct form of participation.
-
-**Group Chat is one of the four main features, not a central system controlling the other three.**
-
-Likewise, the final four features should not be confused with the three formally documented design iterations.
-
-The iteration structure describes how the design developed; the feature structure describes the final concept.
-
-### 4.5 Borrow the Eyes interaction flow and implemented team mechanics
+Cooperation may remain focused on identifying the artwork. A group can exchange clues effectively without discussing why members noticed different details or experienced different emotions. This distinction between task completion and interpretive exchange informed Blind Eyes.
 
 ![Iteration 3 Borrowed Eyes flow](https://raw.githubusercontent.com/iris0324/babear_deco3500/main/docs/Design/Design_Iteration_3/User_Flow_image/Page2.png)
 
-*Figure 3. Solo and team routes expand participation choices. This design flow is not evidence that every feature is implemented or validated.*
+*Figure 3. Solo and team routes expand participation choices; the flow does not establish implementation or validation of every feature.*
 
-In team-based Borrowed Eyes, each participant writes a personal interpretation to unlock one private clue, then shares that clue with the group before a collective guess.
+See the [Borrowed Eyes interface](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/pages/borrow.js), [submission checks](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/core/events.js) and [full interaction flows](https://github.com/iris0324/babear_deco3500/blob/main/docs/Design/Design_Iteration_3/Interaction_Flow.md).
 
-The implementation requires every player to comment before a formal answer.
+### 4.2 Blind Eyes and Face-to-Face exploration
 
-This creates a functional reason for each participant to contribute, but it also introduces a tension with optional, low-pressure participation.
+Blind Eyes introduces complementary **Eye / Describer** and **Finder / Guesser** roles. The Describer has privileged information about the target artwork and explains visual details and subjective impressions. The Guesser asks questions, interprets descriptions and makes guesses. Colour and composition can be discussed alongside impressions such as warmth, tension or peacefulness.
 
-Requiring an equal number of comments does not necessarily mean that all participants have equal influence over the group's decisions.
+This structure creates reasons to communicate and opportunities to explore how people experience an artwork differently. The Describer can choose an explanation, and the Guesser can question it. However, participants may still concentrate on guessing correctly. Evaluating interpretive exchange therefore requires examining the content and consequences of communication alongside its frequency.
 
-See the [Borrowed Eyes interface](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/pages/borrow.js) and [submission checks](https://github.com/iris0324/babear_deco3500/blob/main/Prototype/functional-prototype/src/core/events.js).
+Face-to-Face testing separately explored shared clues, negotiation and joint decisions in a small group. It raised questions about quieter participants' influence when others spoke more confidently. Face-to-Face was an evaluated collaborative concept; **Group Chat** is a separate feature in the final design.
 
-[Full interaction flows, including entry and Blind Eyes](https://github.com/iris0324/babear_deco3500/blob/main/docs/Design/Design_Iteration_3/Interaction_Flow.md)
+### 4.3 Final integration: Four parallel features
 
-### 4.6 Review of the original experience requirements
+| Feature | Intended experience and social role |
+|---|---|
+| **Borrow the Eyes** | Explore artworks independently or in teams through cropped images, clues and visitor perspectives; combine observation, asynchronous sharing and collaborative discovery. |
+| **Blind Eyes** | Communicate in pairs through asymmetric information, descriptions, questions and guesses, with opportunities for interpretive exchange. |
+| **Group Chat** | Communicate with gallery visitors, find teammates, organise groups and coordinate activities. |
+| **Leave Your Eyes** | Create challenges using images, clues, interpretations and questions, leaving visitor-generated content for future experiences. |
 
-The requirements need a mode-specific reading rather than a claim that every requirement has been fully satisfied.
+The four features describe the final concept; the three iterations describe its development. Visitors need not complete every feature or follow a fixed sequence. Their choices are intended to accommodate different social preferences, a proposition that still requires evaluation.
 
-The following assessment distinguishes what is supported by the design, what remains partially addressed, and what has not yet been sufficiently validated.
+### 4.4 Reviewing the experience requirements
 
-| Requirement | Current review | Assessment |
-|---|---|---|
-| **ER1 — Independent interpretation** | Team play requires a personal interpretation before unlocking a clue. However, browsing and detail pages already show the creator's perspective. Comment-before-clue is implemented; the original interpretation-before-any-social-view sequence is not fully preserved. | **Partially supported** |
-| **ER2 — Return to physical artwork** | Round 2 findings suggest that other perspectives can prompt re-observation. The final design continues to use artwork finding and observation as central activities. However, actual attention to artworks in the final digital prototype has not been fully measured. | **Partially supported; further digital evaluation needed** |
-| **ER3 — Optional, low-pressure social interaction** | Solo offers an alternative to direct interaction, and the final concept includes different participation options. However, comments are still required to unlock clues, and team participation can introduce pressure. Mode choice alone does not establish comfort. | **Partially supported** |
-| **ER4 — Similar and contrasting interpretations** | Iteration 2 supported comparison with previous perspectives, while Round 3 recorded differences in perspective and newly noticed details. These findings support the design direction, but the quality and longer-term impact of interpretation exchange remain uncertain. | **Supported by formative observations; not fully validated** |
-| **ER5 — Brief digital interaction** | The design intends to redirect attention to artworks through searching, observation and comparison. Actual screen time and attention competition in the final digital prototype have not been sufficiently evaluated. | **Not yet validated** |
-| **ER6 — Control over sharing and privacy** | Early paper contribution sheets requested permission for anonymous reuse, and some prototype flows provide guest or anonymous participation. However, contribution requirements, stored messages, sharing consent, retention and withdrawal controls remain incomplete. | **Partially addressed; significant ethical and implementation gaps remain** |
+| Requirement | Current assessment |
+|---|---|
+| **ER1: Independent interpretation** | **Partially supported.** Comments precede clue unlocking, but browsing and detail pages already expose the creator's perspective. The original interpretation-before-any-social-view sequence is not fully preserved. |
+| **ER2: Physical observation** | **Partially supported.** Round 2 suggested re-observation, and artwork finding remains central. Attention in the final digital experience needs measurement. |
+| **ER3: Optional participation** | **Partially supported.** Solo provides an alternative to direct interaction, but required comments and team decisions may introduce pressure. |
+| **ER4: Different interpretations** | **Supported by formative observations of comparison**, perspective differences and new details. Exchange quality and lasting effects remain uncertain. |
+| **ER5: Brief digital interaction** | **Not yet validated.** Intended returns to artworks need evaluation through screen time and attention measures. |
+| **ER6: Sharing and privacy** | **Partially addressed.** Paper reuse permission and guest or anonymous participation provide some controls; sharing consent, retention and withdrawal remain incomplete. |
 
-This review shows that the design has progressed towards its original requirements, but several requirements remain in tension with the implemented mechanics.
+ER1 and ER3 expose a central tension: encouraging contributions can undermine independent interpretation and voluntary participation. Further refinement should address that tension rather than assume additional features satisfy the requirements.
 
-In particular, ER1 and ER3 reveal that encouraging contribution can conflict with independent interpretation and voluntary participation.
+## 5. Round 3: Evaluation and design implications
 
-These tensions should inform future refinement rather than being hidden by a claim of complete requirement satisfaction.
+On **14 October 2026**, **four people** completed four two-player Blind Eyes rounds. Three also joined one Face-to-Face session. These overlapping activities were small formative evaluations, rather than independent comparative trials or validation of the final online build.
 
-## 5. Round 3: What evaluation changed
-
-On **14 October 2026**, **four people** completed four two-player Blind Eyes rounds.
-
-Three also joined one Face-to-Face session.
-
-These overlapping activities were small formative evaluations, not independent comparative trials or validation of the final online build.
-
-### 5.1 Recorded observations
-
-Blind Eyes observations recorded:
-
-| Observation category | Recorded events |
+| Blind Eyes observation category | Recorded events |
 |---|---:|
 | Perspective initiations | 17 |
 | Interpretive explanations | 17 |
@@ -309,164 +132,42 @@ Blind Eyes observations recorded:
 | Perspective differences | 10 |
 | Newly noticed details | 14 |
 
-These are **event counts**, not participant numbers or direct measures of exchange quality.
+These are **event counts**, not participant numbers or direct measures of exchange quality. Participants explained, responded and encountered differences, but some interpretive questions mainly served artwork identification. Communication created opportunities for perspective exchange without establishing deeper understanding.
 
-The observations indicate that the interaction generated communication around artworks, including explanations, responses and differences in perspective.
+Face-to-Face interviews described negotiation and influence, while a quieter participant found speaking up difficult. Structured observation and confirmed task-success data were incomplete. The evidence therefore supports questions about interaction design rather than claims that a particular mode produces stronger social outcomes.
 
-However, the presence of communication does not automatically establish deeper mutual understanding.
+### Implications and proposed refinements
 
-Interpretive questions sometimes served mainly to identify the artwork.
+The findings suggest evaluating task success and social value separately. Identifying an artwork is one outcome; understanding another person's interpretation is another. Future tests should examine whether contributions change what someone notices, how they interpret the artwork or how the group decides.
 
-Face-to-Face interviews described negotiation and influence, but a quieter participant found speaking up difficult.
+We propose testing an **optional post-reveal comparison**, clearer opportunities for the Describer to explain subjective impressions, and participation structures that support quieter members without requiring equal speaking time. Alternatives are also needed when partners do not respond or visitors wish to leave. These are proposed refinements; the post-reveal comparison is not a confirmed implemented and tested feature.
 
-Structured observation and confirmed task-success data were incomplete.
-
-### 5.2 What the evaluation suggested
-
-The testing informed several important reflections.
-
-**Communication occurred, but its purpose varied.**
-
-Participants asked questions and responded to one another, yet some exchanges remained focused on obtaining information needed to guess the artwork.
-
-**Perspective differences created opportunities for further discussion.**
-
-Recorded differences and newly noticed details suggest that the interaction could expose participants to alternative observations. However, the testing did not establish whether these opportunities consistently developed into deeper understanding.
-
-**Group participation was not automatically equal.**
-
-The quieter participant's experience suggested that collaborative activities require attention to participation structure, not simply shared goals.
-
-**Task success and social value should be evaluated separately.**
-
-Finding the correct artwork is one possible outcome. Understanding how another person interprets an artwork is a different outcome and requires different evaluation evidence.
-
-### 5.3 Design implications and proposed refinements
-
-We therefore propose testing:
-
-- an optional post-reveal comparison that invites participants to discuss different interpretations after identifying the artwork;
-- clearer opportunities for the Eye / Describer to explain subjective impressions;
-- participation structures that support quieter members without requiring equal speaking time;
-- ways to evaluate whether another person's contribution changes what a participant notices or how a group makes decisions;
-- alternatives when a partner does not respond or a visitor does not wish to continue interacting.
-
-These are **proposed refinements, not validated outcomes**.
-
-In particular, the optional post-reveal comparison should not be presented as a confirmed implemented and tested feature.
-
-Future evaluation should track how contributions change attention or decisions, alongside talk frequency.
-
-See [Round 3 results](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_3/Testing_Results.md).
-
-### 5.4 Evaluation limitations
-
-The Round 3 activities were formative and involved a small, overlapping group of participants.
-
-The observations were useful for identifying interaction opportunities and problems, but they do not support broad generalisations about gallery visitors.
-
-We did not conduct a controlled comparison demonstrating that one feature produced deeper interpretation or stronger social connection than another.
-
-The testing also did not establish long-term engagement, lasting reciprocal understanding, production-level safety, or the effectiveness of every final online feature.
-
-These limitations define the next questions for evaluation rather than invalidating the design insights gained from the activities.
+Small overlapping samples, missing observations and the absence of a controlled mode comparison limit generalisation. The activities did not establish long-term engagement, lasting reciprocal understanding, production-level safety or the effectiveness of every online feature. See [Round 3 results](https://github.com/iris0324/babear_deco3500/blob/main/docs/Evaluation/Round_3/Testing_Results.md).
 
 ## 6. Theory and ethical reflection
 
-### 6.1 Social interaction and information asymmetry
+The asymmetric-interaction framework of **[Bréhault et al. (2025)](#references)** helps analyse access to previous visitors' traces, the Describer's privileged information, the Guesser's dependence on questions and team members' complementary clues. It explains opportunities for communication and coordination, while leaving their quality open to evaluation. We use this framework retrospectively and do not claim it guided every earlier decision. Our [literature synthesis](https://github.com/iris0324/babear_deco3500/blob/main/docs/Research/Iteration3/Literature_And_Findings.md) connects asymmetry with museum coordination and meaning-making research.
 
-As an explicit reading of the current design, the asymmetric-interaction framework of **[Bréhault et al. (2025)](#references)** helps identify who can access which information:
+We use communication, cooperation, coordination and collaboration as working distinctions, rather than a validated scale of social depth. Communication includes asynchronous exchange; cooperation includes contributing to a shared task; coordination concerns organising contributions and actions. Collaboration may involve joint interpretation and decision-making. These forms can overlap, and a team or shared goal does not establish interpretive depth. This distinction prevents message counts, task completion and reciprocal understanding from being treated as equivalent outcomes.
 
-- a previous visitor's trace or interpretation;
-- the Eye / Describer's privileged view of an artwork;
-- the Finder / Guesser's need to ask questions;
-- team members' complementary private clues.
+Ethical questions changed alongside the interaction structures. Round 2 contribution sheets requested permission for anonymous reuse. Later accounts, location checks, live communication and visitor-generated content raise questions about consent, retention, withdrawal, unwanted contact and moderation. Early exposure to others' views may anchor interpretation; compulsory contribution may exclude visitors or create social pressure.
 
-This provides a useful analytical lens for understanding why participants may need to communicate or coordinate.
+The [dedicated ethics page](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations) applies the Ethical Disclaimer tool to affected stakeholders, potential harms and accepted responsibilities ([Ethics for Designers, n.d.](#references)). Its analysis is ongoing design reflection, not evidence that all risks are resolved. Encouraging interaction must remain compatible with a visitor's decision to participate quietly or stop.
 
-However, information asymmetry creates an opportunity for interaction; it does not by itself prove that meaningful cooperation or perspective exchange has occurred.
+## 7. Prototype scope and next priorities
 
-We do not claim the framework guided every earlier decision. It is used here as a retrospective analytical perspective on the current design.
+The prototype combines implemented functionality with interaction concepts. **Conceptual design, implemented behaviour and evaluated outcomes require separate assessment.**
 
-Our [literature synthesis](https://github.com/iris0324/babear_deco3500/blob/main/docs/Research/Iteration3/Literature_And_Findings.md) connects asymmetry with museum coordination and meaning-making research.
-
-### 6.2 Distinguishing communication, cooperation and collaboration
-
-The design process also highlighted the importance of distinguishing different forms of social interaction. The descriptions below are working distinctions used to analyse this project, rather than a validated scale of social depth or a claim that every activity belongs to only one category.
-
-**Communication** can occur when visitors exchange observations or interpretations asynchronously, as demonstrated by the Iteration 2 Borrowed Eyes concept.
-
-**Cooperation** becomes more visible when participants contribute information towards a shared task, such as identifying an artwork together.
-
-**Coordination** is involved when participants organise contributions, exchange clues or agree on actions.
-
-**Collaboration** may involve joint interpretation, discussion and decision-making, but the presence of a team or shared goal does not automatically establish the depth of collaboration.
-
-These distinctions help explain why the design developed beyond simply displaying other people's comments.
-
-They also prevent us from treating message counts, task completion and reciprocal understanding as equivalent outcomes.
-
-### 6.3 Ethical reflection throughout the process
-
-Ethical considerations also constrain the experience.
-
-Round 2 contribution sheets requested permission for anonymous reuse.
-
-Later accounts, location checks and comments require renewed scrutiny of consent, retention and withdrawal.
-
-Early exposure to others' views risks anchoring, while compulsory contribution risks exclusion.
-
-The development of live communication and visitor-generated content introduces further responsibilities relating to privacy, unwanted contact, moderation and safe participation.
-
-Different social preferences also create a tension between encouraging interaction and respecting a visitor's decision not to engage.
-
-These remain linked design and ethics questions; a full ethics-framework assessment belongs on the [dedicated page](https://github.com/iris0324/babear_deco3500/wiki/Ethical-Considerations).
-
-The ethical analysis should be understood as ongoing design reflection rather than proof that all risks have been resolved. The dedicated ethics page applies the Ethical Disclaimer tool, which asks designers to identify affected stakeholders, potential harms and the responsibilities they accept ([Ethics for Designers, n.d.](#references)).
-
-## 7. Prototype scope and limitations
-
-The final prototype demonstrates the main Borrowed Eyes design concept, but its components differ in technical implementation and evaluation status.
-
-The distinction between **conceptual design**, **implemented interaction**, and **validated behaviour** is important when interpreting the final result.
-
-| Component | Documented status |
+| Component | Current scope |
 |---|---|
-| **Borrow the Eyes** | Browser-based proof of concept supporting Solo and Team interaction flows. Individual comments, private clues, clue sharing and collective guessing demonstrate the intended mechanics. Local interactions do not establish shared persistence across independent devices. |
-| **Blind Eyes** | Iris completed and refined the backend. The online flow includes anonymous sign-in, matching, room-based chat and backend-managed game state. The team confirmed successful on-site online testing with two phones: QR-code access, partner matching and visibility of the matched partner. This confirms the tested connection flow, without claiming every feature or edge case was evaluated. |
-| **Group Chat** | One of the four main features in the final design. The gallery communication and group-coordination experience is represented in the prototype, but wider gallery chat should not be described as a validated production-level online service. |
-| **Leave Your Eyes** | The creator interface supports constructing artwork-based challenges, including images, comments, clues and questions. Current publication is browser-local and does not automatically add user-created challenges to the live online Blind Eyes dataset. |
-| **Accounts and location verification** | Interface flows and guest access are available, but location permission success is not reliable gallery-presence verification. The current prototype should not be described as having secure geofencing. |
-| **Reporting, blocking and moderation** | Some safety controls are demonstrated locally. They do not establish operational server-side moderation, enforceable blocking or a complete incident-response process. |
+| **Borrow the Eyes** | Browser-based Solo and Team proof of concept, including comments, private clues, sharing and collective guessing. Local interaction does not establish shared persistence across independent devices. |
+| **Blind Eyes** | Iris completed and refined the adopted backend, including anonymous sign-in, matching, room chat and backend-managed game state. The team confirmed two-phone QR access, successful matching and visibility of the partner on site. This verifies the tested connection flow, without establishing evaluation of every feature or edge case. |
+| **Group Chat** | Gallery communication and group coordination are represented in the prototype; wider gallery chat is not a validated production-level online service. |
+| **Leave Your Eyes** | The creator interface supports images, comments, clues and questions. Publication is browser-local and does not automatically add challenges to the online Blind Eyes dataset. |
+| **Accounts and location** | Guest and interface flows are available. Successful location permission does not establish gallery presence or secure geofencing. |
+| **Safety controls** | Reporting, muting or blocking demonstrations include local controls, without operational server-side moderation, enforceable blocking or a complete incident-response process. |
 
-The prototype therefore demonstrates a combination of implemented functionality and interaction concepts.
-
-It should not be described as a fully deployed gallery platform.
-
-### Key limitations
-
-Small samples, self-reported survey preferences, missing observations and no controlled mode comparison limit our conclusions.
-
-Long-term participation, moderation, accessibility and screen attention need further study.
-
-The online Blind Eyes matching test provides evidence for the tested multiplayer connection flow, not for the safety, accessibility or social effectiveness of the entire system.
-
-Similarly, the presence of four main features in the final design does not mean that all four have the same degree of backend implementation or testing.
-
-### Next evaluation priorities
-
-The next evaluation priority is to test whether the implemented social interactions redirect attention to art and support reciprocal exchange.
-
-More specifically, future work should investigate:
-
-1. **Interpretive depth:** Do participants respond to another person's subjective interpretation, or mainly exchange information needed to finish a task?
-2. **Physical attention:** Do the interactions encourage visitors to return to the artwork, and how much time do they spend looking at the screen?
-3. **Participation comfort:** Can quieter or less socially confident visitors participate without unnecessary pressure?
-4. **Mode choice:** Do the four main features support different visitor preferences in practice?
-5. **Technical reliability:** How do matching, disconnection, non-response and multi-device interaction behave in realistic conditions?
-6. **Ethics and accessibility:** Are consent, privacy, moderation and accessible alternatives sufficient for a real gallery deployment?
-
-These questions reflect the limitations identified through the current design and formative evaluation.
+Further evaluation should examine interpretive depth, physical attention and participation comfort across the available features. It should also test matching, disconnection, non-response and multi-device reliability in realistic conditions. Consent, privacy, moderation and accessible alternatives require further work before gallery deployment. The online connection test cannot establish the safety, accessibility or social effectiveness of the whole system.
 
 ## 8. Team contributions
 
@@ -476,8 +177,8 @@ Responsibilities overlapped; all members participated in testing and design disc
 
 | Member | Main contributions |
 |---|---|
-| Yunlin Wang (Iris) | Initial website architecture, frontend and UI/UX foundation; completed and refined the full backend used in the final prototype; code integration and repository organisation. |
-| Yining Zhu (Ning) | Research documentation, survey design, interview synthesis and evidence organisation; prototype refinement. |
+| Yunlin Wang (Iris) | Initial website architecture, frontend and UI/UX foundation; completed the backend used in the final prototype; code integration and repository organisation. |
+| Yining Zhu (Ning) | Research documentation, survey design and interview synthesis; GitHub, Wiki and submission organisation and review; developed an earlier backend version not adopted in the final prototype. |
 | Binyan Zhang (Zoe) | Interviews, testing and analysis; user flows for both rounds; later website and final prototype refinement. |
 | Muchu Wang (Muchu) | Wiki and process documentation; interviews, testing, evaluation synthesis and collaborative concept development. |
 | Xinyue Chang (Ivy) | Team coordination, concept and interaction design, prototype development and visual refinement; poster design. |
